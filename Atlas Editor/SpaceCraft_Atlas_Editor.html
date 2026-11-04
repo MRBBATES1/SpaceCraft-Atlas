@@ -552,7 +552,7 @@ function attachSuggest(input, cfg){
   if(!input || input.dataset.sug) return;
   input.dataset.sug = '1';
   input.setAttribute('autocomplete','off');
-  const show = ()=>{ const q = input.value.trim(); openSug(input, rankMatches(cfg.pool(), q, cfg.exclude), q, cfg.onPick); };
+  const show = ()=>{ const q = cfg.query ? cfg.query() : input.value.trim(); openSug(input, rankMatches(cfg.pool(), q, cfg.exclude), q, cfg.onPick); };
   input.addEventListener('input', ()=>{ input.value.trim() ? show() : closeSug(); });
   input.addEventListener('keydown', e=>{
     const open = sug.input===input && sug.el?.classList.contains('open');
@@ -567,6 +567,46 @@ function attachSuggest(input, cfg){
   });
   input.addEventListener('blur', ()=>setTimeout(()=>{ if(sug.input===input) closeSug(); }, 120));
 }
+// ─── Single-value text fields (planet Designation / Type, Conditions) ───────
+// Suggestions are every value already used for that field on any planet.
+// Comma-separated values are split, so "Temperate, Toxic Atmosphere" offers
+// both parts; typing after a comma suggests for that part only.
+function fieldPool(key){
+  const set = new Set(); if(!atlas) return [];
+  atlas.sectors.forEach(sc=>sc.systems.forEach(sy=>(sy.planets||[]).forEach(p=>{
+    const val = String(p[key]??'').trim(); if(!val) return;
+    set.add(val);
+    if(val.includes(',')) val.split(',').map(x=>x.trim()).filter(Boolean).forEach(x=>set.add(x));
+  })));
+  return [...set].sort((a,b)=>a.localeCompare(b));
+}
+function attachFieldSuggest(inputId, key){
+  const inp = document.getElementById(inputId); if(!inp) return;
+  const parts = ()=> inp.value.split(',');
+  const lastPart = ()=> parts().pop().trim();
+  const earlier = ()=> parts().slice(0,-1).map(x=>x.trim()).filter(Boolean);
+  const setLast = val=>{
+    const before = earlier();
+    inp.value = before.length ? before.join(', ') + ', ' + val : val;
+  };
+  attachSuggest(inp, {
+    query: lastPart,
+    pool: ()=> fieldPool(key),
+    // Don't offer what is already in the field
+    exclude: x => {
+      const l = x.toLowerCase();
+      return earlier().some(t=>t.toLowerCase()===l) || (!earlier().length && inp.value.trim().toLowerCase()===l);
+    },
+    onPick: val => { setLast(val); inp.focus(); },
+    // Enter: match the existing spelling/casing of the last part if known
+    onEnter: () => {
+      const q = lastPart(); if(!q) return;
+      const known = fieldPool(key).find(x=>x.toLowerCase()===q.toLowerCase());
+      if(known) setLast(known);
+    }
+  });
+}
+
 function bindTagInput(id){
   const inp = document.getElementById('tag-inp-'+id); if(!inp) return;
   const kind = TAG_KIND[id];
@@ -884,12 +924,12 @@ function buildPlanetForm(){
   </div>
   <div class="sc-field">
     <div class="lbl">Designation / Type</div>
-    <input class="sc-inp" id="inp-planet-type" placeholder="e.g. Terrestrial, Gas Giant…">
+    <input class="sc-inp" id="inp-planet-type" placeholder="Start typing for suggestions… e.g. Terrestrial">
   </div>
 </div>
 <div class="sc-field" style="margin-top:4px;">
   <div class="lbl">Conditions</div>
-  <input class="sc-inp" id="inp-planet-cond" placeholder="e.g. Temperate, Toxic Atmosphere…">
+  <input class="sc-inp" id="inp-planet-cond" placeholder="Start typing for suggestions… separate several with commas">
 </div>
 <div class="sc-row col2" style="margin-top:4px;align-items:start;">
   <div class="sc-field">
@@ -921,6 +961,8 @@ function bindPlanetForm(){
   document.getElementById('tags-deposits-wrap').innerHTML = buildTagsWidget('deposits',[]);
   document.getElementById('tags-bases-wrap').innerHTML = buildTagsWidget('bases',[]);
   initTags('resources',[]); initTags('deposits',[]); initTags('bases',[]);
+  attachFieldSuggest('inp-planet-type','type');
+  attachFieldSuggest('inp-planet-cond','conditions');
 
   const secSel = document.getElementById('sel-planet-sector');
   const sysSel = document.getElementById('sel-planet-sys');

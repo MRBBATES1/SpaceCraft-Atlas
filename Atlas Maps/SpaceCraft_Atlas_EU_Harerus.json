@@ -15,7 +15,9 @@
     },
     "Iron Nugget": {
       "Magnetite": "19.03",
+      "Titanomagnetite": "7.1",
       "Ferrous Outcrop": "4.6",
+      "Basalt Shell": "3.3",
       "Iron Spherule": "2.0"
     },
     "Copper Ore": {
@@ -47,12 +49,15 @@
     "a-Carbon": {
       "Coal Deposit": "40.0/h",
       "Coal Clump": "3.6",
+      "Vitreous Carbon": "3.3",
       "Siderite": "1.6"
     },
     "Silicate": {
       "Sandstone Deposit": "100.0/h",
       "Sandstone Mound": "3.4",
       "Chalcedony Shell": "1.0",
+      "Basalt Shell": "<1",
+      "Elmerite": "<1",
       "Hollow Outcrop": "<1",
       "White Feldspar Mound": "<1",
       "Chalcopyrite": "<1"
@@ -61,8 +66,10 @@
       "Clay Shell": "2.7"
     },
     "Calcite": {
+      "Zircon": "<1",
       "Clay Shell": "<1",
-      "Siderite": "<1"
+      "Siderite": "<1",
+      "Basalt Shell": "<1"
     },
     "Sulfur": {
       "Sulphuric Stone": "5.8"
@@ -73,7 +80,8 @@
     "Quartz": {
       "White Quartz": "2.2",
       "Chalcedony Shell": "1.3",
-      "Gray Quartz": "1.0"
+      "Gray Quartz": "1.0",
+      "Basalt Shell": "<1"
     },
     "Aquamarine": {
       "Clay Shell": "1.8",
@@ -110,10 +118,13 @@
       "Chalcedony Shell": "6.5"
     },
     "Calcified Invariant": {
-      "Chalcedony Shell": "<1"
+      "Chalcedony Shell": "<1",
+      "Basalt Shell": "<1",
+      "Iron Spherule": "<1"
     },
     "Hematite": {
-      "Iron Spherule": "3.2"
+      "Iron Spherule": "3.2",
+      "Basalt Shell": "1.1"
     },
     "Emerald": {
       "Clay Shell": "<1"
@@ -133,6 +144,14 @@
     "Brine Water": {
       "Brine Pool": "400.0/h",
       "Brine Water Geyser": "100L"
+    },
+    "Titanium Ore": {
+      "Titanium Deposit": "60.0/h",
+      "Titanomagnetite": "4.0",
+      "Basalt Shell": "<1"
+    },
+    "Sulphuric Acid": {
+      "Vitriol Geyser": "100L"
     }
   },
   "sectors": [
@@ -195,9 +214,9 @@
             "PC-699H",
             "Delphuni (DG-132G)",
             "Rushion (XG-146V)",
-            "OE-1084N",
-            "VE-7240N",
-            "IW-3758N"
+            "Vushax (OE-1084N)",
+            "Octices Xaxion (IW-3758N)",
+            "Piseus (VE-724ON)"
           ]
         }
       ]
@@ -709,7 +728,7 @@
             "Sceda (SV-623Z)",
             "Sallion (OR-335C)",
             "Dracion Sigma (TP-897J)",
-            "LO-66OK"
+            "Loraco Ralyx (LO-660K)"
           ]
         },
         {
@@ -879,34 +898,64 @@
           "planets": [
             {
               "name": "Rushion I",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Coal Clump",
+                "Siderite",
+                "Cupric Stone",
+                "Graphite"
+              ],
+              "deposits": [
+                "Copper Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Rushion II",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Sandstone Mound",
+                "Siderite",
+                "Gray Quartz"
+              ],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Rushion III",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Cupric Stone",
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Ferric Stone"
+              ],
+              "deposits": [
+                "Copper Deposit",
+                "Iron Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Rushion IV",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Cupric Outcrop",
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Ferric Stone"
+              ],
+              "deposits": [
+                "Copper Deposit",
+                "Iron Deposit"
+              ],
               "bases": []
             }
           ],
@@ -975,34 +1024,62 @@
           "planets": [
             {
               "name": "Cashax I",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Zircon",
+                "Ferrous Outcrop",
+                "Sandstone Mound",
+                "Ferric Stone"
+              ],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Cashax II",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Cupric Stone",
+                "Ferrous Outcrop",
+                "Brassy Outcrop",
+                "Chalcopyrite",
+                "Chalcocite"
+              ],
+              "deposits": [
+                "Copper Deposit",
+                "Iron Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Cashax III",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Sandstone Mound",
+                "Gray Quartz"
+              ],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Cashax IV",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Cupric Outcrop",
+                "Sandstone Mound",
+                "Chalcopyrite",
+                "Chalcocite"
+              ],
+              "deposits": [
+                "Copper Deposit"
+              ],
               "bases": []
             }
           ],
@@ -1032,26 +1109,48 @@
           "planets": [
             {
               "name": "Sceda I",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Cupric Stone",
+                "Siderite",
+                "Coal Clump",
+                "Brassy Outcrop",
+                "Graphite"
+              ],
+              "deposits": [
+                "Copper Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Sceda II",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Cupric Stone",
+                "Brassy Outcrop",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [
+                "Copper Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Sceda III",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Siderite",
+                "Ferrous Outcrop",
+                "Gray Quartz"
+              ],
+              "deposits": [
+                "Iron Deposit"
+              ],
               "bases": []
             }
           ],
@@ -1486,7 +1585,7 @@
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
-                "Ferrous",
+                "Ferrous Outcrop",
                 "Cupric Stone",
                 "Ferric Stone",
                 "Sandstone Mound",
@@ -1680,7 +1779,7 @@
                 "Chalcedony Shell",
                 "Wolframite",
                 "Cupric Stone",
-                "Unknown Resource",
+                "Ferrous Outcrop",
                 "Sandstone Mound",
                 "Malachite",
                 "Tenorite",
@@ -1974,9 +2073,9 @@
             "Tymala (XU-499D)",
             "Ricax (XW-535D)",
             "Ophites Delta (QK-751F)",
-            "TH-4341Q",
-            "AM-6688Y",
-            "ZH-6596Y"
+            "Lyva (TH-4341Q)",
+            "Vamuna (AM-6688Y)",
+            "Centaco Theta (ZH-6596Y)"
           ]
         },
         {
@@ -2610,7 +2709,7 @@
             "Sucor Theta (HJ-934B)",
             "Ceteia Sigma (KK-98OJ)",
             "Xephites (GP-395F)",
-            "ZH-6596Y",
+            "Centaco Theta (ZH-6596Y)",
             "KO-1853Q",
             "PH-7569U",
             "QU-8348A"
@@ -2699,9 +2798,24 @@
             {
               "name": "Vollo I",
               "type": "Terrestrial",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Brassy Outcrop",
+                "Siderite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                "Coal Clump",
+                "Ferric Stone",
+                "Graphite"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
               "bases": []
             },
             {
@@ -2733,25 +2847,64 @@
             {
               "name": "Vollo III",
               "type": "Terrestrial",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "conditions": "Hot",
+              "resources": [
+                "Coal Clump",
+                "Chalcedony Shell",
+                "Brine Water Geyser",
+                "Wolframite",
+                "Ferrous Outcrop",
+                "Graphite",
+                "Sandstone Mound",
+                "Gray Quartz",
+                "Siderite",
+                "Cupric Stone",
+                "Brassy Outcrop"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Sandstone Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Vollo IV",
               "type": "Terrestrial",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Siderite",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Pyrite Formation",
+                "Coal Clump"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Vollo V",
               "type": "Terrestrial",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "conditions": "Hot",
+              "resources": [
+                "Coal Clump",
+                "Wolframite",
+                "Ferrous Outcrop",
+                "Pyrite Formation",
+                "Graphite",
+                "Ferric Stone"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
               "bases": []
             }
           ],
@@ -2811,7 +2964,7 @@
             "HN-982Q",
             "Roreia (NV-701U)",
             "Ceteia Sigma (KK-98OJ)",
-            "XY-2950"
+            "XY-295O"
           ]
         },
         {
@@ -2970,9 +3123,8 @@
             "Sallion (OR-335C)",
             "Ricax (XW-535D)",
             "Silleia (NP-667V)",
-            "LO-66OK",
-            "Maphax (JJ-129Q)",
-            "Loraco Ralyx (LO-660K)"
+            "Loraco Ralyx (LO-660K)",
+            "Maphax (JJ-129Q)"
           ]
         },
         {
@@ -3025,10 +3177,9 @@
           ],
           "ftl": [
             "Dracion Sigma (TP-897J)",
-            "LO-66OK",
+            "Loraco Ralyx (LO-660K)",
             "Tucyx Alpha (QP-441R)",
-            "Maphax (JJ-129Q)",
-            "Loraco Ralyx (LO-660K)"
+            "Maphax (JJ-129Q)"
           ]
         },
         {
@@ -3254,7 +3405,7 @@
           "ftl": [
             "Silleia (NP-667V)",
             "Tucyx Alpha (QP-441R)",
-            "LO-66OK",
+            "Loraco Ralyx (LO-660K)",
             "Xutus (WM-180H)",
             "Ophices (PI-445C)",
             "Xetalis (KD-339Y)",
@@ -3431,7 +3582,7 @@
                   "name": "Unknown Resource",
                   "dark_side": true
                 },
-                "Hollow Outctop",
+                "Hollow Outcrop",
                 "Cupric Stone",
                 "Aquamarine"
               ],
@@ -4035,17 +4186,42 @@
           "planets": [
             {
               "name": "Loraco Ralyx I",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Water Geyser",
+                "Brassy Outcrop",
+                "Chalcocite",
+                "Clay Shell",
+                "Cupric Stone",
+                "Chalcopyrite",
+                {
+                  "name": "White Feldspar Mound",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Loraco Ralyx II",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
+              "type": "Terrestrial",
+              "conditions": "Frozen",
+              "resources": [
+                "Tenorite",
+                "Cooperite",
+                "Brine Water Geyser",
+                "Azurite",
+                "Malachite",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                }
+              ],
               "deposits": [],
               "bases": []
             }
@@ -4075,33 +4251,74 @@
           "planets": [
             {
               "name": "Ricax I",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Chalcocite",
+                "Water Geyser",
+                "Chalcopyrite",
+                "Clay Shell",
+                "Brassy Outcrop",
+                "White Feldspar Mound",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Aluminum Deposit",
+                "Copper Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Ricax II",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                "Chalcedony Shell",
+                "Sulphuric Stone",
+                "Chalcocite",
+                "Chalcopyrite",
+                "Cupric Stone"
+              ],
+              "deposits": [
+                "Sandstone Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Ricax III",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Chalcedony Shell",
+                "Hollow Outcrop"
+              ],
+              "deposits": [
+                "Sandstone Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Ricax IV",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Chalcedony Shell",
+                "Hollow Outcrop"
+              ],
               "deposits": [],
               "bases": []
             }
@@ -4310,8 +4527,8 @@
             "Ratex Silleia (WM-682Z)",
             "Philula (DO-5332Q)",
             "Xephites (GP-395F)",
-            "TH-4341Q",
-            "BG-2808N"
+            "Lyva (TH-4341Q)",
+            "Cetax Vira (BG-2808N)"
           ]
         },
         {
@@ -4605,7 +4822,1959 @@
             "MN-7204Y",
             "VM-4804Q",
             "NK-636E",
-            "BG-2808N"
+            "Cetax Vira (BG-2808N)"
+          ]
+        },
+        {
+          "name": "Centaco Theta",
+          "code": "ZH-6596Y",
+          "planets": [
+            {
+              "name": "Centaco Theta I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Malachite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Azurite",
+                "Tenorite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Centaco Theta II",
+              "type": "Terrestrial",
+              "conditions": "Hot",
+              "resources": [
+                "Brassy Outcrop",
+                "Sulphuric Stone",
+                "Chalcopyrite",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Chalcocite",
+                "Cupric Stone",
+                "Wolframite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "CEN-BH4",
+              "resources": [
+                "Plagnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "CEN-AL2",
+              "resources": [
+                "Titanite",
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Tymala (XU-499D)",
+            "Xephites (GP-395F)",
+            "Vamuna (AM-6688Y)",
+            "Urola (RS-5497U)",
+            "KO-1853Q"
+          ]
+        },
+        {
+          "name": "Vamuna",
+          "code": "AM-6688Y",
+          "planets": [
+            {
+              "name": "Vamuna I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Coal Clump",
+                "Cupric Stone",
+                "Ferric Stone",
+                "Vitriol Geyser",
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Chalcocite",
+                "Chalcopyrite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Vamuna II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Ferrous Outcrop",
+                "Water Geyser",
+                "Siderite",
+                "Clay Shell",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "VAM-9X8",
+              "resources": [
+                "Magnetite",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "VAM-AJ7",
+              "resources": [
+                "Plagnetite",
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Centaco Theta (ZH-6596Y)",
+            "Xephites (GP-395F)",
+            "Lyva (TH-4341Q)",
+            "Pheshax Major (YU-1498A)",
+            "Urola (RS-5497U)"
+          ]
+        },
+        {
+          "name": "Urola",
+          "code": "RS-5497U",
+          "planets": [
+            {
+              "name": "Urola I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Coal Clump",
+                "Water Geyser",
+                "Clay Shell",
+                "Chalcedony Shell",
+                "Sandstone Mound",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Urola II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Brine Water Geyser",
+                "Chalcocite",
+                "Chalcopyrite",
+                "Vitriol Geyser",
+                "Brassy Outcrop",
+                "Cinnabar",
+                "Cupric Stone"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Urola III",
+              "type": "Terrestrial",
+              "conditions": "Hot",
+              "resources": [
+                "Brine Water Geyser",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Wolframite",
+                "Siderite",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Urola IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Siderite",
+                "Coal Clump",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Elmerite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Urola V",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Siderite",
+                "Sandstone Mound",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Chalcedony Shell",
+                "Coal Clump",
+                {
+                  "name": "Gray Quartz",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "URO-CH5",
+              "resources": [
+                "White Quartz",
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Vamuna (AM-6688Y)",
+            "Centaco Theta (ZH-6596Y)",
+            "KO-1853Q",
+            "Pheshax Major (YU-1498A)",
+            "Letices (OD-194T)",
+            "NG-7021U"
+          ]
+        },
+        {
+          "name": "Pheshax Major",
+          "code": "YU-1498A",
+          "planets": [
+            {
+              "name": "Pheshax Major I",
+              "type": "Terrestrial",
+              "conditions": "Frozen",
+              "resources": [
+                "Cooperite",
+                "Cupric Stone",
+                "Brine Water Geyser",
+                "Brassy Outcrop",
+                "Tenorite",
+                "Ferric Stone",
+                "Malachite",
+                "Ferrous Outcrop",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Pheshax Major II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Chalcocite",
+                "Brassy Outcrop",
+                "Cupric Stone",
+                "Chalcopyrite",
+                "Ferrous Outcrop"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Pheshax Major III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Tungsten Reduction",
+                "Aluminum Reduction",
+                "Turquoise Clump",
+                "Sandstone Mound",
+                "Turquoise Stone",
+                "Gigantic Diamonds"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Pheshax Major IV",
+              "type": "Terrestrial",
+              "conditions": "Very Hot",
+              "resources": [
+                "Wolframite",
+                "Coal Clump",
+                "Chalcedony Shell",
+                "Ferrous Outcrop",
+                "Magnetite",
+                "Cinnabar",
+                "Unknown Resource",
+                "Unknown Resource"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Pheshax Major V",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Chalcopyrite",
+                "Chalcedony Shell",
+                "Vitriol Geyser",
+                "Chalcocite",
+                "Brassy Outcrop",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "PHE-8W1",
+              "resources": [
+                "Magnetite",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "PHE-FR7",
+              "resources": [
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Vamuna (AM-6688Y)",
+            "Urola (RS-5497U)",
+            "Letices (OD-194T)",
+            "Maxor (YZ-889P)",
+            "Lyva (TH-4341Q)",
+            "Miseda (AI-98OL)"
+          ]
+        },
+        {
+          "name": "Lyva",
+          "code": "TH-4341Q",
+          "planets": [
+            {
+              "name": "Lyva I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Titanomagnetite",
+                "Ferric Stone",
+                "Ferrous Outcrop",
+                "Magnetite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Lyva II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Ferrous Outcrop",
+                "Water Geyser",
+                "Siderite",
+                "Clay Shell",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Lyva III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Titanomagnetite",
+                "Magnetite",
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Cupric Outcrop",
+                "Malachite",
+                "Tenorite",
+                "Azurite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Lyva IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brine Water Geyser",
+                "Water Geyser",
+                "Clay Shell",
+                "Cinnabar"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "LYV-DN8",
+              "resources": [
+                "White Quartz",
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "LYV-CI4",
+              "resources": [
+                "Titanite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Xephites (GP-395F)",
+            "Vamuna (AM-6688Y)",
+            "Pheshax Major (YU-1498A)",
+            "Maxor (YZ-889P)",
+            "Ureni (WD-232F)",
+            "Cetax Vira (BG-2808N)",
+            "Ophites Delta (QK-751F)"
+          ]
+        },
+        {
+          "name": "Cetax Vira",
+          "code": "BG-2808N",
+          "planets": [
+            {
+              "name": "Cetax Vira I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Brassy Outcrop",
+                "Sandstone Mound",
+                "Cupric Outcrop"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Cetax Vira II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Ferrous Outcrop",
+                "Brassy Outcrop",
+                "Cupric Stone",
+                "Ferric Stone",
+                "Vitriol Geyser",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Chalcopyrite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Cetax Vira III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Tungsten Reduction",
+                "Turquoise Clump",
+                "Sulphuric Stone",
+                "Chalcocite",
+                "Turquoise Stone",
+                "Chalcopyrite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Cetax Vira IV",
+              "type": "Terrestrial",
+              "conditions": "Frozen",
+              "resources": [
+                "Cooperite",
+                "Water Geyser",
+                "Tenorite",
+                "Clay Shell",
+                "Malachite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Cetax Vira V",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Coal Clump",
+                "Ferric Stone",
+                {
+                  "name": "Siderite",
+                  "dark_side": true
+                },
+                {
+                  "name": "Graphite",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "CET-9G5",
+              "resources": [
+                "Vitreous Carbon",
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "CET-CE5",
+              "resources": [
+                "Titanite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Lyva (TH-4341Q)",
+            "Philula (DO-5332Q)",
+            "NK-636E",
+            "Ureni (WD-232F)",
+            "Ophites Delta (QK-751F)"
+          ]
+        },
+        {
+          "name": "Ureni",
+          "code": "WD-232F",
+          "planets": [
+            {
+              "name": "Ureni I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Coal Clump",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                "Siderite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Ureni II",
+              "type": "Terrestrial",
+              "conditions": "Hot",
+              "resources": [
+                "Ferrous Outcrop",
+                "Brine Water Geyser",
+                "Clay Shell",
+                "Ferric Stone",
+                "Wolframite",
+                {
+                  "name": "Cinnabar",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "URE-805",
+              "resources": [
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Cetax Vira (BG-2808N)",
+            "Lyva (TH-4341Q)",
+            "Maxor (YZ-889P)",
+            "XD-78OR",
+            "NK-636E"
+          ]
+        },
+        {
+          "name": "Maxor",
+          "code": "YZ-889P",
+          "planets": [
+            {
+              "name": "Maxor I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Cupric Stone",
+                "Sulphuric Stone",
+                "Water Geyser",
+                "Brassy Outcrop",
+                "Clay Shell",
+                "Chalcopyrite",
+                "Chalcocite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Maxor II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brine Water Geyser",
+                "Magnetite",
+                "Basalt Shell",
+                "Titanomagnetite",
+                "Cinnabar"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Maxor III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Cupric Stone",
+                "Sulphuric Stone",
+                "Basalt Shell",
+                "Chalcopyrite",
+                "Titanomagnetite",
+                "Magnetite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Maxor IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Titanomagnetite",
+                "Ferric Stone",
+                "Magnetite",
+                "Basalt Shell"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Maxor V",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Chalcedony Shell",
+                "Cupric Stone",
+                "Gray Quartz"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "MAX-DZ4",
+              "resources": [
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Ureni (WD-232F)",
+            "Lyva (TH-4341Q)",
+            "Pheshax Major (YU-1498A)",
+            "ZI-98OL",
+            "ID-557N",
+            "XD-78OR",
+            "Miseda (AI-98OL)"
+          ]
+        },
+        {
+          "name": "Miseda",
+          "code": "AI-98OL",
+          "planets": [
+            {
+              "name": "Miseda I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Magnetite",
+                "Titanomagnetite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Basalt Shell",
+                "Hollow Outcrop"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Miseda II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brine Water Geyser",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Miseda III",
+              "type": "Terrestrial",
+              "conditions": "Hot",
+              "resources": [
+                "Ferrous Outcrop",
+                "Brine Water Geyser",
+                "Wolframite",
+                "Clay Shell",
+                "Cinnabar"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Miseda IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                "Titanomagnetite",
+                "Coal Clump",
+                "Chalcedony Shell",
+                "Gray Quartz",
+                "Magnetite",
+                "Basalt Shell"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Miseda V",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Cupric Stone",
+                "Brassy Outcrop",
+                "Titanomagnetite",
+                "Magnetite",
+                "Basalt Shell",
+                "Ferrous Outcrop",
+                "Malachite",
+                "Azurite",
+                "Tenorite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "MIS-CR7",
+              "resources": [
+                "Graphite",
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "MIS-BQ8",
+              "resources": [
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Maxor (YZ-889P)",
+            "Pheshax Major (YU-1498A)",
+            "Letices (OD-194T)",
+            "LS-637H",
+            "ID-557N"
+          ]
+        },
+        {
+          "name": "Letices",
+          "code": "OD-194T",
+          "planets": [
+            {
+              "name": "Letices I",
+              "type": "Terrestrial",
+              "conditions": "Hot",
+              "resources": [
+                "Ferrous Outcrop",
+                "Sandstone Mound",
+                "Chalcedony Shell",
+                "Wolframite",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Letices II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Cupric Stone",
+                "Ferric Stone",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                {
+                  "name": "Malachite",
+                  "dark_side": true
+                },
+                {
+                  "name": "Tenorite",
+                  "dark_side": true
+                },
+                {
+                  "name": "Azurite",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Letices III",
+              "type": "Terrestrial",
+              "conditions": "Hot",
+              "resources": [
+                "Ferrous Outcrop",
+                "Brine Water Geyser",
+                "Wolframite",
+                "Ferric Stone",
+                "Coal Clump",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Letices IV",
+              "type": "Terrestrial",
+              "conditions": "Hot",
+              "resources": [
+                "Ferrous Outcrop",
+                "Brine Water Geyser",
+                "Ferric Stone",
+                "Wolframite",
+                "Malachite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Azurite",
+                "Tenorite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "LET-BR3",
+              "resources": [
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Miseda (AI-98OL)",
+            "Pheshax Major (YU-1498A)",
+            "Urola (RS-5497U)",
+            "LS-637H",
+            "Muva (AF-9652U)",
+            "DA-309W",
+            "NG-7021U"
+          ]
+        },
+        {
+          "name": "Muva",
+          "code": "AF-9652U",
+          "planets": [
+            {
+              "name": "Muva I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Chalcocite",
+                "Ferrous Outcrop",
+                "Cupric Stone",
+                "Ferric Stone",
+                "Chalcopyrite",
+                "Sulphuric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Muva II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Magnetite",
+                "Titanomagnetite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                "Basalt Shell"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Muva III",
+              "type": "Terrestrial",
+              "conditions": "Frozen",
+              "resources": [
+                "Tenorite",
+                "Chalcopyrite",
+                "Brassy Outcrop",
+                "Sulphuric Stone",
+                "Cupric Stone",
+                "Unknown Resource",
+                "Malachite",
+                "Cooperite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Muva IV",
+              "type": "Terrestrial",
+              "conditions": "Hot",
+              "resources": [
+                "Sandstone Mound",
+                "Coal Clump",
+                "Chalcedony Shell",
+                "Wolframite",
+                "Ferrous Outcrop",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "MUV-8F4",
+              "resources": [
+                "Vitreous Carbon",
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Letices (OD-194T)",
+            "DA-309W",
+            "Vica (XL-453M)",
+            "MT-57OON",
+            "LS-637H"
+          ]
+        },
+        {
+          "name": "Vica",
+          "code": "XL-453M",
+          "planets": [
+            {
+              "name": "Vica I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Chalcopyrite",
+                "Brassy Outcrop",
+                "Cupric Outcrop",
+                "Chalcocite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Vica II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Aluminum Reduction",
+                "Turquoise Clump",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Sandstone Mound",
+                "Turquoise Stone",
+                "Hollow Outcrop"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Vica III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Coal Clump",
+                "Sandstone Mound",
+                "Water Geyser",
+                "Clay Shell",
+                "Chalcedony Shell",
+                "Gray Quartz"
+              ],
+              "deposits": [],
+              "bases": [
+                "Abandoned Ship"
+              ]
+            },
+            {
+              "name": "Vica IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Magnetite",
+                "Titanomagnetite",
+                "Ferrous Outcrop",
+                "Brassy Outcrop",
+                "Malachite",
+                "Basalt Shell",
+                "Cupric Stone",
+                "Azurite",
+                "Tenorite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "VIC-9T4",
+              "resources": [
+                "Magnetite",
+                "Titanite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "VIC-DX4",
+              "resources": [
+                "Titanite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Muva (AF-9652U)",
+            "DA-309W",
+            "MT-57OON",
+            "ZI-6196A",
+            "QR-5394U",
+            "KQ-2417Q"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strand",
+      "systems": [
+        {
+          "name": "Octices Xaxion",
+          "code": "IW-3758N",
+          "planets": [
+            {
+              "name": "Octices Xaxion I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Titanomagnetite",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Basalt Shell",
+                "Magnetite",
+                "Coal Clump",
+                "Gray Quartz",
+                "Siderite",
+                "Chalcedony Shell",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Octices Xaxion II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Chalcocite",
+                "Sulphuric Stone",
+                "Brassy Outcrop",
+                "Cupric Stone",
+                "Chalcopyrite",
+                "Magnetite",
+                "Unknown Resource",
+                "Unknown Resource"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Octices Xaxion III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Cupric Stone",
+                "Magnetite",
+                "Ferrous Outcrop",
+                "Basalt Shell",
+                "Titanomagnetite",
+                "Brassy Outcrop",
+                "Malachite",
+                "Siderite",
+                "Tenorite",
+                "Azurite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Octices Xaxion IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Zircon",
+                "Brassy Outcrop",
+                "Cupric Stone"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Octices Xaxion V",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Sulphuric Stone",
+                "Ferric Stone",
+                "Coal Clump",
+                "Siderite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Vitriol Pool"
+              ],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "OCT-CJ9",
+              "resources": [
+                "Plagnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "OCT-9N9",
+              "resources": [
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Solar Alpha (HX-700R)",
+            "PC-699H",
+            "EJ-708X",
+            "DW-4558A",
+            "Maxa (JM-527X)",
+            "Vushax (OE-1084N)"
+          ]
+        },
+        {
+          "name": "Vushax",
+          "code": "OE-1084N",
+          "planets": [
+            {
+              "name": "Vushax I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Coal Clump",
+                "Sulphuric Stone",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Siderite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Vushax II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Coal Clump",
+                "Titanomagnetite",
+                "Siderite",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Magnetite",
+                "Sandstone Mound",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Titanium Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Vushax III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Titanomagnetite",
+                "Ferric Stone",
+                "Brassy Outcrop",
+                "Cupric Stone",
+                "Basalt Shell",
+                "Ferrous Outcrop",
+                "Magnetite",
+                "Malachite",
+                "Siderite",
+                "Azurite",
+                "Tenorite"
+              ],
+              "deposits": [
+                "Titanium Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Vushax IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Sandstone Mound",
+                "Coal Clump",
+                "Chalcocite",
+                "Cupric Stone",
+                "Chalcopyrite",
+                "Brassy Outcrop",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": [
+                "The Company's Processing Plant"
+              ]
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "VUS-9O8",
+              "resources": [
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Solar Alpha (HX-700R)",
+            "Octices Xaxion (IW-3758N)",
+            "Creshion (BW-367J)",
+            "VE-7240N",
+            "Maxa (JM-527X)",
+            "Piseus (VE-724ON)"
+          ]
+        },
+        {
+          "name": "Piseus",
+          "code": "VE-724ON",
+          "planets": [
+            {
+              "name": "Piseus I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Coal Clump",
+                {
+                  "name": "Ferric Stone",
+                  "dark_side": true
+                },
+                {
+                  "name": "Ferrous Outcrop",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit",
+                "Vitriol Pool"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Piseus II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Coal Clump",
+                "Chalcocite",
+                "Cupric Stone",
+                "Brassy Outcrop",
+                "Magnetite",
+                "Sulphuric Stone",
+                "Titanomagnetite",
+                "Chalcopyrite",
+                "Basalt Shell"
+              ],
+              "deposits": [
+                "Titanium Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Piseus III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Zircon",
+                "Ferrous Outcrop",
+                "Coal Clump",
+                "Sandstone Mound",
+                "Gigantic Diamonds"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "PIS-ABO",
+              "resources": [
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Vushax (OE-1084N)",
+            "Solar Alpha (HX-700R)",
+            "Eridion (SF-8981N)",
+            "Vavor (JG-578E)",
+            "YN-901M",
+            "YR-986A",
+            "FF-788G",
+            "Creshion (BW-367J)"
+          ]
+        },
+        {
+          "name": "Eridion",
+          "code": "SF-8981N",
+          "planets": [
+            {
+              "name": "Eridion I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Brassy Outcrop",
+                "Cupric Stone",
+                "Ferrous Outcrop",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [
+                "Iron Deposit",
+                "Copper Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Eridion II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Cupric Stone",
+                "Magnetite",
+                "Brassy Outcrop",
+                "Coal Clump",
+                "Titanomagnetite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Unknown Resource",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Eridion III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Chalcocite",
+                "Chalcopyrite",
+                "Cupric Stone",
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Coal Clump"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Eridion IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Chalcocite",
+                "Basalt Shell",
+                "Chalcopyrite",
+                "Ferrous Outcrop",
+                "Magnetite",
+                "Ferric Stone",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [
+                "Iron Deposit",
+                "Coal Deposit",
+                "Titanium Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Eridion V",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Brassy Outcrop",
+                "Chalcopyrite",
+                "Cupric Stone",
+                "Sulphuric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "ERI-9B3",
+              "resources": [
+                "Magnetite",
+                "White Quartz"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Piseus (VE-724ON)",
+            "Vavor (JG-578E)",
+            "LX-804T",
+            "YN-901M",
+            "MQ-683M"
+          ]
+        },
+        {
+          "name": "Vavor",
+          "code": "JG-578E",
+          "planets": [
+            {
+              "name": "Vavor I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Titanomagnetite",
+                "Ferrous Outcrop",
+                "Magnetite",
+                "Siderite",
+                "Basalt Shell",
+                "Ferric Stone",
+                "Coal Clump",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Vavor II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Siderite",
+                "Coal Clump",
+                "Cupric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Vavor III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Magnetite",
+                "Siderite",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Titanomagnetite",
+                "Cupric Stone",
+                "Brassy Outcrop",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Vavor IV",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Coal Clump",
+                "Sandstone Mound",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Chalcedony Shell",
+                "Cupric Stone",
+                "Brassy Outcrop"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "VAV-DW7",
+              "resources": [
+                "White Quartz",
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "VAV-BZ1",
+              "resources": [
+                "Iron Spherule"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Eridion (SF-8981N)",
+            "Piseus (VE-724ON)",
+            "Creshion (BW-367J)",
+            "QN-864V",
+            "OR-278K",
+            "LX-804T"
+          ]
+        },
+        {
+          "name": "Creshion",
+          "code": "BW-367J",
+          "planets": [
+            {
+              "name": "Creshion I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Ferrous Outcrop",
+                "Coal Clump",
+                "Ferric Stone",
+                "Vitriol Geyser",
+                "Magnetite",
+                "Titanomagnetite",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Creshion II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                "Magnetite",
+                "Chalcocite",
+                "Sulphuric Stone",
+                "Vitriol Geyser",
+                "Titanomagnetite",
+                "Cupric Stone",
+                "Gray Quartz",
+                "Chalcedony Shell",
+                "Chalcopyrite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [],
+          "ftl": [
+            "Vavor (JG-578E)",
+            "Piseus (VE-724ON)",
+            "Vushax (OE-1084N)",
+            "Maxa (JM-527X)",
+            "NF-656N",
+            "YV-692S",
+            "QN-864V"
+          ]
+        },
+        {
+          "name": "Maxa",
+          "code": "JM-527X",
+          "planets": [
+            {
+              "name": "Maxa I",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Titanomagnetite",
+                "Magnetite",
+                "Coal Clump",
+                "Basalt Shell",
+                "Graphite"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Titanium Deposit",
+                "Iron Deposit",
+                "Vitriol Pool"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Maxa II",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Coal Clump",
+                "Chalcocite",
+                "Sulphuric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                "Vitriol Geyser",
+                "Chalcopyrite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Chalcedony Shell",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Maxa III",
+              "type": "Terrestrial",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Chalcopyrite",
+                "Ferrous Outcrop",
+                "Vitriol Geyser",
+                "Ferric Stone",
+                "Chalcocite",
+                "Cupric Stone",
+                "Brassy Outcrop",
+                "Sandstone Mound",
+                "Chalcedony Shell"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "MAX-AD1",
+              "resources": [
+                "Vitreous Carbon",
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Creshion (BW-367J)",
+            "Vushax (OE-1084N)",
+            "Octices Xaxion (IW-3758N)",
+            "DW-4558A",
+            "LN-141Q",
+            "ZV-993W",
+            "NF-656N"
           ]
         }
       ]

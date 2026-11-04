@@ -441,8 +441,8 @@
   .here-label { font-family: var(--mono); font-size: var(--fs-xs); letter-spacing: 2px; text-transform: uppercase; color: var(--green); }
   .sys-title-code { font-family: var(--mono); font-size: var(--fs-md); color: var(--accent); letter-spacing: 2px; margin-bottom: 4px; }
   .sys-header-right { margin-left: auto; text-align: right; }
-  .sys-sector-tag { font-family: var(--mono); font-size: var(--fs-sm); padding: 3px 8px; border: 1px solid var(--border2); color: var(--text2); border-radius: 1px; letter-spacing: 1px; display: inline-block; margin-bottom: 4px; }
-  .sys-ftl-count { font-family: var(--mono); font-size: var(--fs-sm); color: var(--text3); }
+  .sys-sector-tag { font-family: var(--mono); font-size: var(--fs-sm); padding: 3px 8px; border: 1px solid var(--border2); color: var(--text); border-radius: 1px; letter-spacing: 1px; display: inline-block; margin-bottom: 4px; }
+  .sys-ftl-count { font-family: var(--mono); font-size: var(--fs-sm); color: var(--text); }
 
   .section-head {
     font-family: var(--head); font-size: var(--fs-sm); font-weight: 700;
@@ -538,20 +538,21 @@
   .rule-sources-table { width: 100%; border-collapse: collapse; margin-bottom: 8px; }
   .rule-source { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--border); font-size: var(--fs-base); }
   .rule-source:last-child { border-bottom: none; }
-  .rule-source:hover { background: var(--bg3); }
+  .rule-source { cursor: pointer; position: relative; transition: background .15s; }
+  .rule-source:hover, .rule-source:focus-visible { background: var(--accent-glow); outline: none; }
+  .rule-source:hover .rule-source-name, .rule-source:focus-visible .rule-source-name { color: var(--accent); }
+  .rule-source.active { background: var(--accent-glow); box-shadow: inset 2px 0 0 var(--accent); }
+  .rule-source.active .rule-source-name { color: var(--accent); }
+  .rule-source[data-tip]::after {
+    content: attr(data-tip); position: absolute; left: 14px; bottom: calc(100% - 4px);
+    background: var(--bg2); color: var(--text); border: 1px solid var(--accent2);
+    font-family: var(--mono); font-size: var(--fs-sm); letter-spacing: .5px;
+    padding: 4px 8px; border-radius: 2px; white-space: nowrap; pointer-events: none;
+    opacity: 0; transform: translateY(4px); transition: opacity .12s, transform .12s; z-index: 20;
+  }
+  .rule-source[data-tip]:hover::after, .rule-source[data-tip]:focus-visible::after { opacity: 1; transform: translateY(0); }
   .rule-source-name { color: var(--text2); font-family: var(--mono); font-size: var(--fs-md); letter-spacing: 1px; }
   .rule-source-rate { color: var(--green); font-family: var(--mono); font-size: var(--fs-md); font-weight: 600; letter-spacing: 1px; }
-  .rule-card-footer { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; }
-  .rule-filter-btn {
-    font-family: var(--mono); font-size: var(--fs-sm);
-    color: var(--text3); border: 1px solid var(--border2);
-    background: transparent; padding: 3px 8px;
-    border-radius: 2px; cursor: pointer;
-    letter-spacing: .5px; transition: all .15s;
-    display: flex; align-items: center; gap: 4px;
-  }
-  .rule-filter-btn:hover { color: var(--accent); border-color: var(--accent2); background: var(--accent-glow); }
-  .rule-filter-btn.active { color: var(--accent); border-color: var(--accent); background: var(--accent-glow); }
   .resource-filter-bar {
     display: flex; align-items: center; gap: 8px;
     padding: 6px 12px;
@@ -1077,10 +1078,9 @@ function renderSidebar() {
 
   // Resource filter mode — show only systems with planets containing the resource's source nodes
   if (resourceFilter && !query) {
-    const sources = atlasData.universe_rules[resourceFilter] ? Object.keys(atlasData.universe_rules[resourceFilter]) : [];
     const matches = getAllSystems().filter(s =>
       s.planets.concat(s.asteroids || []).some(p =>
-        (p.resources || []).some(r => sources.includes(resName(r))) ||
+        (p.resources || []).some(r => resName(r) === resourceFilter) ||
         (p.deposits || []).some(d => d === resourceFilter)
       )
     );
@@ -1247,10 +1247,8 @@ function renderSysItem(sys, jumps = null) {
   // Work out if any planet matches the active resource filter
   let depositHighlight = false;
   if (resourceFilter) {
-    const sources = atlasData.universe_rules[resourceFilter]
-      ? Object.keys(atlasData.universe_rules[resourceFilter]) : [];
     depositHighlight = bodies.some(p =>
-      (p.resources || []).some(r => sources.includes(resName(r))) ||
+      (p.resources || []).some(r => resName(r) === resourceFilter) ||
       (p.deposits || []).some(d => d === resourceFilter)
     );
   }
@@ -1343,10 +1341,8 @@ function renderDetail() {
         inner = `<div class="unknown-overlay">// Unexplored //</div>`;
       } else {
         // Work out which resources match the active filter
-        const filterSources = resourceFilter && atlasData.universe_rules[resourceFilter]
-          ? Object.keys(atlasData.universe_rules[resourceFilter]) : [];
         const planetMatches = resourceFilter && (
-          (p.resources || []).some(r => filterSources.includes(resName(r))) ||
+          (p.resources || []).some(r => resName(r) === resourceFilter) ||
           (p.deposits || []).some(d => d === resourceFilter)
         );
 
@@ -1355,7 +1351,7 @@ function renderDetail() {
 
         if ((p.resources || []).length) {
           inner += `<div class="tag-group"><div class="tag-group-label">Resources</div><div class="tags">${p.resources.map(r => {
-            const isMatch = filterSources.includes(resName(r));
+            const isMatch = resourceFilter && resName(r) === resourceFilter;
             return `<span class="tag ${isMatch ? 'tag-res-highlight' : 'tag-res'}${resDark(r) ? ' tag-dark' : ''}">${resName(r)}${darkIcon(r)}</span>`;
           }).join('')}</div></div>`;
         }
@@ -1399,18 +1395,16 @@ function renderDetail() {
   // Asteroid Belts (shown after Stations & Installations)
   const belts = filledBelts(sys);
   if (belts.length > 0) {
-    const beltFilterSources = resourceFilter && atlasData.universe_rules[resourceFilter]
-      ? Object.keys(atlasData.universe_rules[resourceFilter]) : [];
     html += `<div class="section-head">Asteroid Belts</div><div class="asteroids-grid">`;
     belts.forEach(a => {
       const matches = resourceFilter && (
-        (a.resources || []).some(r => beltFilterSources.includes(resName(r))) ||
+        (a.resources || []).some(r => resName(r) === resourceFilter) ||
         (a.deposits || []).some(d => d === resourceFilter)
       );
       let inner = '';
       if ((a.resources || []).length) {
         inner += `<div class="tag-group"><div class="tag-group-label">Resources</div><div class="tags">${a.resources.map(r =>
-          `<span class="tag ${beltFilterSources.includes(resName(r)) ? 'tag-res-highlight' : 'tag-res'}">${resName(r)}</span>`).join('')}</div></div>`;
+          `<span class="tag ${resourceFilter && resName(r) === resourceFilter ? 'tag-res-highlight' : 'tag-res'}">${resName(r)}</span>`).join('')}</div></div>`;
       }
       if ((a.deposits || []).length) {
         inner += `<div class="tag-group"><div class="tag-group-label">Deposits</div><div class="tags">${a.deposits.map(d =>
@@ -1461,16 +1455,20 @@ function renderRulesDetail(panel) {
     return;
   }
 
-  const isFiltered = resourceFilter === res;
+  const isFiltered = !!resourceFilter && Object.prototype.hasOwnProperty.call(sources, resourceFilter);
 
   const sourceRows = Object.entries(sources).map(function(entry) {
-    return '<div class="rule-source"><span class="rule-source-name">' + entry[0] + '</span><span class="rule-source-rate">' + entry[1] + '</span></div>';
+    const name = entry[0];
+    const active = resourceFilter === name;
+    const tipText = active ? 'Click to clear search for ' + name : 'Click to search for ' + name;
+    return '<div class="rule-source' + (active ? ' active' : '') + '" role="button" tabindex="0"'
+      + ' data-tip="' + escHtml(tipText) + '" aria-label="' + escHtml(tipText) + '"'
+      + ' onclick="setResourceFilter(\'' + jsArg(name) + '\')"'
+      + ' onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();setResourceFilter(\'' + jsArg(name) + '\')}">'
+      + '<span class="rule-source-name">' + escHtml(name) + '</span><span class="rule-source-rate">' + entry[1] + '</span></div>';
   }).join('');
 
-  const filterLabel = isFiltered ? 'Clear filter' : 'Find planets';
-  const filterActive = isFiltered ? 'active' : '';
-
-  panel.innerHTML = '<div class="sys-header"><div><div class="sys-title-code">// RESOURCE INDEX //</div><div class="sys-title">' + res + '</div></div><div class="sys-header-right"><div class="sys-sector-tag">Resource Data</div><div class="sys-ftl-count">' + Object.keys(sources).length + ' SOURCE NODE' + (Object.keys(sources).length !== 1 ? 'S' : '') + '</div></div></div><div class="section-head">Yield rates by source node</div><div class="rule-card' + (isFiltered ? ' filtered' : '') + '"><div class="rule-name">' + res + '</div>' + sourceRows + '<div class="rule-card-footer"><button class="rule-filter-btn ' + filterActive + '" onclick="setResourceFilter(\'' + jsArg(res) + '\')" title="' + filterLabel + '"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg> ' + filterLabel + '</button></div></div>';
+  panel.innerHTML = '<div class="sys-header"><div><div class="sys-title-code">// RESOURCE INDEX //</div><div class="sys-title">' + res + '</div></div><div class="sys-header-right"><div class="sys-sector-tag">Resource Data</div><div class="sys-ftl-count">' + Object.keys(sources).length + ' SOURCE NODE' + (Object.keys(sources).length !== 1 ? 'S' : '') + '</div></div></div><div class="section-head">Yield rates by source node</div><div class="rule-card' + (isFiltered ? ' filtered' : '') + '"><div class="rule-name">' + res + '</div>' + sourceRows + '</div>';
 }
 
 // ── TOOLTIP POSITIONING ──

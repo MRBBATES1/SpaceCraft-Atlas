@@ -21,6 +21,7 @@ Each map covers the full hierarchy of your server's space:
 - **Systems** — star systems within each sector, with FTL jump connections listed
 - **Planets** — individual bodies within each system, showing type, conditions, resources, deposits, and any known installations
 - **Stations** — space stations within a system, including owner, exploration level, and available facilities
+- **Asteroid Belts** — asteroid belts within a system, showing the resources, deposits, and any known installations found there
 
 See Disclaimer for Data Accuracy statement.
 ---
