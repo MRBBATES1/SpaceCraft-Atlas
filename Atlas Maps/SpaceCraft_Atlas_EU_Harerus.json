@@ -152,6 +152,9 @@
     },
     "Sulphuric Acid": {
       "Vitriol Geyser": "100L"
+    },
+    "Zirconium Nugget": {
+      "Zircon": "7.8"
     }
   },
   "sectors": [
@@ -164,7 +167,7 @@
           "planets": [
             {
               "name": "Solar Alpha I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -175,7 +178,7 @@
             },
             {
               "name": "Solar Alpha II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -216,7 +219,7 @@
             "Rushion (XG-146V)",
             "Vushax (OE-1084N)",
             "Octices Xaxion (IW-3758N)",
-            "Piseus (VE-724ON)"
+            "Piseus (VE-7240N)"
           ]
         }
       ]
@@ -230,7 +233,7 @@
           "planets": [
             {
               "name": "Janus I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -243,7 +246,7 @@
             },
             {
               "name": "Janus II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -257,7 +260,7 @@
             },
             {
               "name": "Janus IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -270,7 +273,7 @@
             },
             {
               "name": "Janus V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -283,7 +286,7 @@
             },
             {
               "name": "Janus III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -332,7 +335,7 @@
           "planets": [
             {
               "name": "Delphuni I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -348,7 +351,7 @@
             },
             {
               "name": "Delphuni II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -366,7 +369,7 @@
             },
             {
               "name": "Delphuni III",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -379,7 +382,7 @@
             },
             {
               "name": "Delphuni IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -392,7 +395,7 @@
             },
             {
               "name": "Delphuni V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -433,7 +436,7 @@
           "planets": [
             {
               "name": "Hydo I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -448,7 +451,7 @@
             },
             {
               "name": "Hydo II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -464,7 +467,7 @@
             },
             {
               "name": "Hydo III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -504,7 +507,7 @@
           "planets": [
             {
               "name": "Sisheda III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -521,7 +524,7 @@
             },
             {
               "name": "Sisheda I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Siderite",
@@ -537,7 +540,7 @@
             },
             {
               "name": "Sisheda II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -617,7 +620,7 @@
           "planets": [
             {
               "name": "Relor Cephyx I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -633,7 +636,7 @@
             },
             {
               "name": "Relor Cephyx II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -668,7 +671,8 @@
             "Rushion (XG-146V)",
             "Sallion (OR-335C)",
             "Octaco Lytion (TQ-284T)",
-            "Phura (VC-7270)"
+            "Phura (VC-7270)",
+            "Xeshax (GS-177W)"
           ]
         },
         {
@@ -677,7 +681,7 @@
           "planets": [
             {
               "name": "Vishoni I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -695,7 +699,7 @@
             },
             {
               "name": "Vishoni II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -737,7 +741,7 @@
           "planets": [
             {
               "name": "Pego I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Siderite",
@@ -753,7 +757,7 @@
             },
             {
               "name": "Pego II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -793,24 +797,24 @@
           "planets": [
             {
               "name": "Cyvyx Coxaco I",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Cyvyx Coxaco II",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Cyvyx Coxaco III",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
@@ -842,32 +846,32 @@
           "planets": [
             {
               "name": "Tilalis I",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Tilalis II",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Tilalis III",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Tilalis IV",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
@@ -898,7 +902,7 @@
           "planets": [
             {
               "name": "Rushion I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -914,7 +918,7 @@
             },
             {
               "name": "Rushion II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -928,7 +932,7 @@
             },
             {
               "name": "Rushion III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -944,7 +948,7 @@
             },
             {
               "name": "Rushion IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Outcrop",
@@ -1024,7 +1028,7 @@
           "planets": [
             {
               "name": "Cashax I",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Zircon",
@@ -1037,7 +1041,7 @@
             },
             {
               "name": "Cashax II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -1055,7 +1059,7 @@
             },
             {
               "name": "Cashax III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -1068,7 +1072,7 @@
             },
             {
               "name": "Cashax IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -1109,7 +1113,7 @@
           "planets": [
             {
               "name": "Sceda I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -1125,7 +1129,7 @@
             },
             {
               "name": "Sceda II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -1140,7 +1144,7 @@
             },
             {
               "name": "Sceda III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -1186,7 +1190,7 @@
           "planets": [
             {
               "name": "Sallion I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -1206,7 +1210,7 @@
             },
             {
               "name": "Sallion II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -1227,7 +1231,7 @@
             },
             {
               "name": "Sallion III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -1270,40 +1274,40 @@
           "planets": [
             {
               "name": "Octaco Lytion I",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Octaco Lytion II",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Octaco Lytion III",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Octaco Lytion IV",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Octaco Lytion V",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
@@ -1335,7 +1339,7 @@
           "planets": [
             {
               "name": "Phoshex I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -1357,7 +1361,7 @@
             },
             {
               "name": "Phoshex II",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Unknown Resource",
@@ -1373,7 +1377,7 @@
             },
             {
               "name": "Phoshex III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -1421,7 +1425,7 @@
           "planets": [
             {
               "name": "Phura I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Cooperite",
@@ -1443,7 +1447,7 @@
             },
             {
               "name": "Phura II",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -1457,7 +1461,7 @@
             },
             {
               "name": "Phura III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -1479,7 +1483,7 @@
             },
             {
               "name": "Phura IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -1510,9 +1514,9 @@
             }
           ],
           "ftl": [
-            "GS-177W",
+            "Xeshax (GS-177W)",
             "Phoshex (RF-915V)",
-            "HN-982Q",
+            "Teco (HN-982Q)",
             "Roreia (NV-701U)",
             "Soceda (EK-751A)",
             "Relor Cephyx (VS-556I)",
@@ -1525,7 +1529,7 @@
           "planets": [
             {
               "name": "Soceda I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -1543,7 +1547,7 @@
             },
             {
               "name": "Soceda II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -1558,7 +1562,7 @@
             },
             {
               "name": "Soceda III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Siderite",
@@ -1581,7 +1585,7 @@
             },
             {
               "name": "Soceda IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -1623,7 +1627,7 @@
           "planets": [
             {
               "name": "Hypatia I",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -1636,7 +1640,7 @@
             },
             {
               "name": "Hypatia II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Sulphuric Stone",
@@ -1654,7 +1658,7 @@
             },
             {
               "name": "Hypatia III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -1682,7 +1686,7 @@
             },
             {
               "name": "Hypatia IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -1697,7 +1701,7 @@
             },
             {
               "name": "Hypatia V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Unknown Resource",
@@ -1749,7 +1753,7 @@
           "planets": [
             {
               "name": "Arices I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -1772,7 +1776,7 @@
             },
             {
               "name": "Arices II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Brassy Outcrop",
@@ -1817,7 +1821,7 @@
           "planets": [
             {
               "name": "Xileda I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -1834,7 +1838,7 @@
             },
             {
               "name": "Xileda II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -1857,7 +1861,7 @@
             },
             {
               "name": "Xileda III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Siderite",
@@ -1882,7 +1886,7 @@
             },
             {
               "name": "Xileda IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -1907,7 +1911,7 @@
             },
             {
               "name": "Xileda V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -1951,7 +1955,7 @@
           "planets": [
             {
               "name": "Xephites I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Outcrop",
@@ -1975,7 +1979,7 @@
             },
             {
               "name": "Xephites II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Brassy Outcrop",
@@ -1999,7 +2003,7 @@
             },
             {
               "name": "Xephites III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -2018,7 +2022,7 @@
             },
             {
               "name": "Xephites IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -2039,7 +2043,7 @@
             },
             {
               "name": "Xephites V",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Zircon",
@@ -2084,40 +2088,40 @@
           "planets": [
             {
               "name": "Sucor Theta I",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Sucor Theta II",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Sucor Theta III",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Sucor Theta IV",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
             },
             {
               "name": "Sucor Theta V",
-              "type": "Unknown",
-              "conditions": "Unknown",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
               "resources": [],
               "deposits": [],
               "bases": []
@@ -2195,7 +2199,7 @@
           "planets": [
             {
               "name": "Simutes I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -2216,7 +2220,7 @@
             },
             {
               "name": "Simutes II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2238,7 +2242,7 @@
             },
             {
               "name": "Simutes III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2259,7 +2263,7 @@
             },
             {
               "name": "Simutes IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Sandstone Mound",
@@ -2302,7 +2306,7 @@
           "planets": [
             {
               "name": "Loshalis II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -2320,7 +2324,7 @@
             },
             {
               "name": "Loshalis V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -2345,7 +2349,7 @@
             },
             {
               "name": "Loshalis III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2362,7 +2366,7 @@
             },
             {
               "name": "Loshalis I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -2381,7 +2385,7 @@
             },
             {
               "name": "Loshalis IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -2424,7 +2428,7 @@
           "planets": [
             {
               "name": "Vaseia Beta IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2447,7 +2451,7 @@
             },
             {
               "name": "Vaseia Beta III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Coal Clump",
@@ -2472,7 +2476,7 @@
             },
             {
               "name": "Vaseia Beta II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2491,7 +2495,7 @@
             },
             {
               "name": "Vaseia Beta I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -2546,7 +2550,7 @@
           "planets": [
             {
               "name": "Opheda I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2568,7 +2572,7 @@
             },
             {
               "name": "Opheda II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Spacekorn Root",
@@ -2599,7 +2603,7 @@
           "planets": [
             {
               "name": "Tymala I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -2619,7 +2623,7 @@
             },
             {
               "name": "Tymala II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2638,7 +2642,7 @@
             },
             {
               "name": "Tymala III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2671,7 +2675,7 @@
             },
             {
               "name": "Tymala IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -2721,7 +2725,7 @@
           "planets": [
             {
               "name": "Ceteia Sigma I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Sulphuric Stone",
@@ -2746,7 +2750,7 @@
             },
             {
               "name": "Ceteia Sigma II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Cooperite",
@@ -2797,7 +2801,7 @@
           "planets": [
             {
               "name": "Vollo I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2820,7 +2824,7 @@
             },
             {
               "name": "Vollo II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -2846,7 +2850,7 @@
             },
             {
               "name": "Vollo III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Coal Clump",
@@ -2869,7 +2873,7 @@
             },
             {
               "name": "Vollo IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -2891,7 +2895,7 @@
             },
             {
               "name": "Vollo V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Coal Clump",
@@ -2923,7 +2927,7 @@
           "planets": [
             {
               "name": "Catices II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -2941,7 +2945,7 @@
             },
             {
               "name": "Catices I",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Zircon",
@@ -2961,7 +2965,7 @@
           "ftl": [
             "Vaseia Beta (ZM-548G)",
             "Loshalis (WE-648N)",
-            "HN-982Q",
+            "Teco (HN-982Q)",
             "Roreia (NV-701U)",
             "Ceteia Sigma (KK-98OJ)",
             "XY-295O"
@@ -2973,7 +2977,7 @@
           "planets": [
             {
               "name": "Roreia I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Ferrous Outcrop",
@@ -3002,7 +3006,7 @@
             },
             {
               "name": "Roreia II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -3019,7 +3023,7 @@
             },
             {
               "name": "Roreia III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Siderite",
@@ -3047,8 +3051,200 @@
             "Vaseia Beta (ZM-548G)",
             "Catices (OZ-704Y)",
             "Phura (VC-7270)",
-            "HN-982Q",
+            "Teco (HN-982Q)",
             "Soceda (EK-751A)"
+          ]
+        },
+        {
+          "name": "Xeshax",
+          "code": "GS-177W",
+          "planets": [
+            {
+              "name": "Xeshax I",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Sandstone Mound",
+                "Sulphuric Stone",
+                "Cupric Stone",
+                "Chalcedony Shell",
+                "Pyrite Formation",
+                {
+                  "name": "Coal Clump",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Xeshax II",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Siderite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                "Ferric Stone",
+                "Coal Clump",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
+              "bases": [
+                "Cairn's Bike Circuit"
+              ]
+            },
+            {
+              "name": "Xeshax III",
+              "type": "Ocean Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Zircon",
+                "Sulphuric Stone",
+                "Brassy Outcrop",
+                "Sandstone Mound",
+                "Cupric Stone",
+                "Pyrite Formation"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Xeshax IV",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                "Coal Clump",
+                "Siderite",
+                "Ferrous Outcrop",
+                "Graphite",
+                "Ferric Stone"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit",
+                "Sandstone Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Xeshax V",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Ferrous Outcrop",
+                "Chalcedony Shell",
+                "Coal Clump",
+                {
+                  "name": "Gray Quartz",
+                  "dark_side": true
+                },
+                {
+                  "name": "Brassy Outcrop",
+                  "dark_side": true
+                },
+                {
+                  "name": "Cupric Stone",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [],
+          "ftl": [
+            "Phura (VC-7270)",
+            "FF-788G",
+            "Teco (HN-982Q)",
+            "Relor Cephyx (VS-556I)"
+          ]
+        },
+        {
+          "name": "Teco",
+          "code": "HN-982Q",
+          "planets": [
+            {
+              "name": "Teco I",
+              "type": "Terrestrial Planet",
+              "conditions": "Hot",
+              "resources": [
+                "Coal Clump",
+                "Sulphuric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                "Unknown Resource",
+                "Wolframite",
+                "Pyrite Formation",
+                "Ferrous Outcrop",
+                "Unknown Resource"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Teco II",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                "Brassy Outcrop",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Cupric Outcrop",
+                "Chalcedony Shell",
+                "Hollow Outcrop",
+                "Unknown Resource",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Sandstone Deposit"
+              ],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [],
+          "ftl": [
+            "Xeshax (GS-177W)",
+            "Phura (VC-7270)",
+            "Roreia (NV-701U)",
+            "Catices (OZ-704Y)",
+            "FF-788G",
+            "XY-295O"
           ]
         }
       ]
@@ -3062,7 +3258,7 @@
           "planets": [
             {
               "name": "Dracion Sigma I",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Aluminum Reduction",
@@ -3078,7 +3274,7 @@
             },
             {
               "name": "Dracion Sigma II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -3094,7 +3290,7 @@
             },
             {
               "name": "Dracion Sigma III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -3133,7 +3329,7 @@
           "planets": [
             {
               "name": "Silleia I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -3188,7 +3384,7 @@
           "planets": [
             {
               "name": "Tucyx Alpha I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Clay Shell",
@@ -3222,7 +3418,7 @@
             },
             {
               "name": "Tucyx Alpha II",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Aluminum Reduction",
@@ -3237,7 +3433,7 @@
             },
             {
               "name": "Tucyx Alpha III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -3255,7 +3451,7 @@
             },
             {
               "name": "Tucyx Alpha IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -3300,7 +3496,7 @@
           "planets": [
             {
               "name": "Sawma I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -3317,7 +3513,7 @@
             },
             {
               "name": "Sawma II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -3335,7 +3531,7 @@
             },
             {
               "name": "Sawma III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -3350,7 +3546,7 @@
             },
             {
               "name": "Sawma IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -3367,7 +3563,7 @@
             },
             {
               "name": "Sawma V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -3421,7 +3617,7 @@
           "planets": [
             {
               "name": "Maphax I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -3436,7 +3632,7 @@
             },
             {
               "name": "Maphax II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -3454,7 +3650,7 @@
             },
             {
               "name": "Maphax III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -3478,7 +3674,7 @@
             },
             {
               "name": "Maphax IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -3494,7 +3690,7 @@
             },
             {
               "name": "Maphax V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "White Feldspar Mound",
@@ -3539,7 +3735,7 @@
           "planets": [
             {
               "name": "Savana I",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Turquoise Clump",
@@ -3556,7 +3752,7 @@
             },
             {
               "name": "Savana II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -3573,7 +3769,7 @@
             },
             {
               "name": "Savana III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -3618,7 +3814,7 @@
           "planets": [
             {
               "name": "Rello I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Water Geyser",
@@ -3641,7 +3837,7 @@
             },
             {
               "name": "Rello II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Water Geyser",
@@ -3661,7 +3857,7 @@
             },
             {
               "name": "Rello III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -3679,7 +3875,7 @@
             },
             {
               "name": "Rello IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -3739,15 +3935,23 @@
           "planets": [
             {
               "name": "Xetalis I",
-              "type": "Unknown",
-              "conditions": "Unknown",
-              "resources": [],
-              "deposits": [],
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                "Chalcocite",
+                "Chalcopyrite",
+                "Sulphuric Stone",
+                "Chalcedony Shell"
+              ],
+              "deposits": [
+                "Sandstone Deposit"
+              ],
               "bases": []
             },
             {
               "name": "Xetalis II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -3755,16 +3959,18 @@
                 "Chalcedony Shell",
                 "Sandstone Mound",
                 "Malachite",
-                "Unknown Resource",
+                "White Feldspar Mound",
                 "Azurite",
                 "Tenorite"
               ],
               "deposits": [
                 "Aluminum Deposit",
                 "Copper Deposit",
-                "Unknown Deposit"
+                "Sandstone Deposit"
               ],
-              "bases": []
+              "bases": [
+                "Terminus's Bike Circuit"
+              ]
             }
           ],
           "stations": [],
@@ -3794,7 +4000,7 @@
           "planets": [
             {
               "name": "Rulla I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -3812,7 +4018,7 @@
             },
             {
               "name": "Rulla II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "White Feldspar Mound",
@@ -3830,7 +4036,7 @@
             },
             {
               "name": "Rulla III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -3848,13 +4054,15 @@
             },
             {
               "name": "Rulla IV",
-              "type": "Terrestrial",
-              "conditions": "Temperate",
+              "type": "Terrestrial Planet",
+              "conditions": "Frozen",
               "resources": [
-                "Sandstone Mound",
-                "Elmerite",
-                "Chalcedony Shell",
-                "Hollow Outcrop"
+                "Tenorite",
+                "Cooperite",
+                "Chalcocite",
+                "Cupric Stone",
+                "Malachite",
+                "Azurite"
               ],
               "deposits": [
                 "Sandstone Deposit"
@@ -3887,7 +4095,7 @@
           "planets": [
             {
               "name": "Toseda Delta I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -3902,7 +4110,7 @@
             },
             {
               "name": "Toseda Delta II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Water Geyser",
@@ -3999,7 +4207,7 @@
           "planets": [
             {
               "name": "Vura I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -4016,7 +4224,7 @@
             },
             {
               "name": "Vura II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -4040,7 +4248,7 @@
             },
             {
               "name": "Vura III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -4186,7 +4394,7 @@
           "planets": [
             {
               "name": "Loraco Ralyx I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Water Geyser",
@@ -4209,7 +4417,7 @@
             },
             {
               "name": "Loraco Ralyx II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Tenorite",
@@ -4251,7 +4459,7 @@
           "planets": [
             {
               "name": "Ricax I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -4273,7 +4481,7 @@
             },
             {
               "name": "Ricax II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -4290,7 +4498,7 @@
             },
             {
               "name": "Ricax III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -4308,7 +4516,7 @@
             },
             {
               "name": "Ricax IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -4537,7 +4745,7 @@
           "planets": [
             {
               "name": "Ratex Silleia I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -4557,7 +4765,7 @@
             },
             {
               "name": "Ratex Silleia II",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Turquoise Clump",
@@ -4574,7 +4782,7 @@
             },
             {
               "name": "Ratex Silleia III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Cooperite",
@@ -4617,7 +4825,7 @@
           "planets": [
             {
               "name": "Peryni I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -4643,7 +4851,7 @@
             },
             {
               "name": "Peryni II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -4664,7 +4872,7 @@
             },
             {
               "name": "Peryni III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -4686,7 +4894,7 @@
             },
             {
               "name": "Peryni IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -4735,7 +4943,7 @@
           "planets": [
             {
               "name": "Philula II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Sandstone Mound",
@@ -4752,7 +4960,7 @@
             },
             {
               "name": "Philula I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -4771,7 +4979,7 @@
             },
             {
               "name": "Philula III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Ferrous Outcrop",
@@ -4831,7 +5039,7 @@
           "planets": [
             {
               "name": "Centaco Theta I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -4858,7 +5066,7 @@
             },
             {
               "name": "Centaco Theta II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Brassy Outcrop",
@@ -4908,7 +5116,7 @@
           "planets": [
             {
               "name": "Vamuna I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -4926,7 +5134,7 @@
             },
             {
               "name": "Vamuna II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -4976,7 +5184,7 @@
           "planets": [
             {
               "name": "Urola I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -4994,7 +5202,7 @@
             },
             {
               "name": "Urola II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -5011,7 +5219,7 @@
             },
             {
               "name": "Urola III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Brine Water Geyser",
@@ -5027,7 +5235,7 @@
             },
             {
               "name": "Urola IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Siderite",
@@ -5045,7 +5253,7 @@
             },
             {
               "name": "Urola V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Siderite",
@@ -5090,7 +5298,7 @@
           "planets": [
             {
               "name": "Pheshax Major I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Cooperite",
@@ -5111,7 +5319,7 @@
             },
             {
               "name": "Pheshax Major II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -5126,7 +5334,7 @@
             },
             {
               "name": "Pheshax Major III",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Tungsten Reduction",
@@ -5141,7 +5349,7 @@
             },
             {
               "name": "Pheshax Major IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Very Hot",
               "resources": [
                 "Wolframite",
@@ -5158,7 +5366,7 @@
             },
             {
               "name": "Pheshax Major V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -5211,7 +5419,7 @@
           "planets": [
             {
               "name": "Lyva I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Titanomagnetite",
@@ -5236,7 +5444,7 @@
             },
             {
               "name": "Lyva II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -5252,7 +5460,7 @@
             },
             {
               "name": "Lyva III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Titanomagnetite",
@@ -5269,7 +5477,7 @@
             },
             {
               "name": "Lyva IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brine Water Geyser",
@@ -5317,7 +5525,7 @@
           "planets": [
             {
               "name": "Cetax Vira I",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -5331,7 +5539,7 @@
             },
             {
               "name": "Cetax Vira II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -5359,7 +5567,7 @@
             },
             {
               "name": "Cetax Vira III",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Tungsten Reduction",
@@ -5374,7 +5582,7 @@
             },
             {
               "name": "Cetax Vira IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Cooperite",
@@ -5392,7 +5600,7 @@
             },
             {
               "name": "Cetax Vira V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -5445,7 +5653,7 @@
           "planets": [
             {
               "name": "Ureni I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -5463,7 +5671,7 @@
             },
             {
               "name": "Ureni II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Ferrous Outcrop",
@@ -5505,7 +5713,7 @@
           "planets": [
             {
               "name": "Maxor I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -5521,7 +5729,7 @@
             },
             {
               "name": "Maxor II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brine Water Geyser",
@@ -5535,7 +5743,7 @@
             },
             {
               "name": "Maxor III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -5555,7 +5763,7 @@
             },
             {
               "name": "Maxor IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -5569,7 +5777,7 @@
             },
             {
               "name": "Maxor V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -5610,7 +5818,7 @@
           "planets": [
             {
               "name": "Miseda I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Magnetite",
@@ -5627,7 +5835,7 @@
             },
             {
               "name": "Miseda II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brine Water Geyser",
@@ -5646,7 +5854,7 @@
             },
             {
               "name": "Miseda III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Ferrous Outcrop",
@@ -5660,7 +5868,7 @@
             },
             {
               "name": "Miseda IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -5676,7 +5884,7 @@
             },
             {
               "name": "Miseda V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -5727,7 +5935,7 @@
           "planets": [
             {
               "name": "Letices I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Ferrous Outcrop",
@@ -5742,7 +5950,7 @@
             },
             {
               "name": "Letices II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -5771,7 +5979,7 @@
             },
             {
               "name": "Letices III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Ferrous Outcrop",
@@ -5789,7 +5997,7 @@
             },
             {
               "name": "Letices IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Ferrous Outcrop",
@@ -5839,7 +6047,7 @@
           "planets": [
             {
               "name": "Muva I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Brassy Outcrop",
@@ -5867,7 +6075,7 @@
             },
             {
               "name": "Muva II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Magnetite",
@@ -5884,7 +6092,7 @@
             },
             {
               "name": "Muva III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Frozen",
               "resources": [
                 "Tenorite",
@@ -5901,7 +6109,7 @@
             },
             {
               "name": "Muva IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Hot",
               "resources": [
                 "Sandstone Mound",
@@ -5944,7 +6152,7 @@
           "planets": [
             {
               "name": "Vica I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -5958,7 +6166,7 @@
             },
             {
               "name": "Vica II",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Aluminum Reduction",
@@ -5976,7 +6184,7 @@
             },
             {
               "name": "Vica III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -5993,7 +6201,7 @@
             },
             {
               "name": "Vica IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -6051,7 +6259,7 @@
           "planets": [
             {
               "name": "Octices Xaxion I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Titanomagnetite",
@@ -6076,7 +6284,7 @@
             },
             {
               "name": "Octices Xaxion II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Chalcocite",
@@ -6093,7 +6301,7 @@
             },
             {
               "name": "Octices Xaxion III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Cupric Stone",
@@ -6112,7 +6320,7 @@
             },
             {
               "name": "Octices Xaxion IV",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Zircon",
@@ -6124,7 +6332,7 @@
             },
             {
               "name": "Octices Xaxion V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -6175,7 +6383,7 @@
             "Solar Alpha (HX-700R)",
             "PC-699H",
             "EJ-708X",
-            "DW-4558A",
+            "Visheia (DW-4558A)",
             "Maxa (JM-527X)",
             "Vushax (OE-1084N)"
           ]
@@ -6186,7 +6394,7 @@
           "planets": [
             {
               "name": "Vushax I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -6211,7 +6419,7 @@
             },
             {
               "name": "Vushax II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -6234,7 +6442,7 @@
             },
             {
               "name": "Vushax III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Titanomagnetite",
@@ -6257,7 +6465,7 @@
             },
             {
               "name": "Vushax IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -6292,16 +6500,16 @@
             "Creshion (BW-367J)",
             "VE-7240N",
             "Maxa (JM-527X)",
-            "Piseus (VE-724ON)"
+            "Piseus (VE-7240N)"
           ]
         },
         {
           "name": "Piseus",
-          "code": "VE-724ON",
+          "code": "VE-7240N",
           "planets": [
             {
               "name": "Piseus I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -6332,7 +6540,7 @@
             },
             {
               "name": "Piseus II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -6353,7 +6561,7 @@
             },
             {
               "name": "Piseus III",
-              "type": "Terrestrial",
+              "type": "Ocean Planet",
               "conditions": "Temperate",
               "resources": [
                 "Zircon",
@@ -6394,7 +6602,7 @@
           "planets": [
             {
               "name": "Eridion I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -6416,7 +6624,7 @@
             },
             {
               "name": "Eridion II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -6438,7 +6646,7 @@
             },
             {
               "name": "Eridion III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -6455,7 +6663,7 @@
             },
             {
               "name": "Eridion IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -6477,7 +6685,7 @@
             },
             {
               "name": "Eridion V",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferrous Outcrop",
@@ -6507,7 +6715,7 @@
             }
           ],
           "ftl": [
-            "Piseus (VE-724ON)",
+            "Piseus (VE-7240N)",
             "Vavor (JG-578E)",
             "LX-804T",
             "YN-901M",
@@ -6520,7 +6728,7 @@
           "planets": [
             {
               "name": "Vavor I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Titanomagnetite",
@@ -6541,7 +6749,7 @@
             },
             {
               "name": "Vavor II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Ferric Stone",
@@ -6561,7 +6769,7 @@
             },
             {
               "name": "Vavor III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Magnetite",
@@ -6579,7 +6787,7 @@
             },
             {
               "name": "Vavor IV",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -6620,9 +6828,9 @@
           ],
           "ftl": [
             "Eridion (SF-8981N)",
-            "Piseus (VE-724ON)",
+            "Piseus (VE-7240N)",
             "Creshion (BW-367J)",
-            "QN-864V",
+            "Camion (QN-864V)",
             "OR-278K",
             "LX-804T"
           ]
@@ -6633,7 +6841,7 @@
           "planets": [
             {
               "name": "Creshion I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -6650,7 +6858,7 @@
             },
             {
               "name": "Creshion II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sandstone Mound",
@@ -6672,12 +6880,12 @@
           "asteroids": [],
           "ftl": [
             "Vavor (JG-578E)",
-            "Piseus (VE-724ON)",
+            "Piseus (VE-7240N)",
             "Vushax (OE-1084N)",
             "Maxa (JM-527X)",
-            "NF-656N",
-            "YV-692S",
-            "QN-864V"
+            "Racices (NF-656N)",
+            "Scoraco (YV-692S)",
+            "Camion (QN-864V)"
           ]
         },
         {
@@ -6686,7 +6894,7 @@
           "planets": [
             {
               "name": "Maxa I",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Titanomagnetite",
@@ -6705,7 +6913,7 @@
             },
             {
               "name": "Maxa II",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Coal Clump",
@@ -6737,7 +6945,7 @@
             },
             {
               "name": "Maxa III",
-              "type": "Terrestrial",
+              "type": "Terrestrial Planet",
               "conditions": "Temperate",
               "resources": [
                 "Sulphuric Stone",
@@ -6771,10 +6979,610 @@
             "Creshion (BW-367J)",
             "Vushax (OE-1084N)",
             "Octices Xaxion (IW-3758N)",
-            "DW-4558A",
-            "LN-141Q",
-            "ZV-993W",
-            "NF-656N"
+            "Visheia (DW-4558A)",
+            "Xomion (LN-141Q)",
+            "Phelyni Xitius (ZV-993W)",
+            "Racices (NF-656N)"
+          ]
+        },
+        {
+          "name": "Visheia",
+          "code": "DW-4558A",
+          "planets": [
+            {
+              "name": "Visheia I",
+              "type": "Ocean Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Sandstone Mound",
+                "Cupric Stone",
+                "Basalt Shell"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Visheia II",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Siderite",
+                "Brassy Outcrop",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Cupric Stone",
+                "Hollow Outcrop",
+                "Coal Clump",
+                "Ferrous Outcrop",
+                "Malachite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Tenorite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Visheia III",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Titanomagnetite",
+                "Magnetite",
+                "Chalcocite",
+                "Chalcopyrite",
+                "Sulphuric Stone",
+                "Cupric Stone"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Vitriol Pool"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Visheia IV",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferrous Outcrop",
+                "Titanomagnetite",
+                "Ferric Stone",
+                "Magnetite",
+                "Cupric Stone",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Brassy Outcrop",
+                "Siderite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "VIS-AS3",
+              "resources": [
+                "Vitreous Carbon",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "VIS-DG5",
+              "resources": [
+                "Titanite",
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Maxa (JM-527X)",
+            "Octices Xaxion (IW-3758N)",
+            "EJ-708X",
+            "XD-399F",
+            "AA-779C",
+            "Xomion (LN-141Q)"
+          ]
+        },
+        {
+          "name": "Xomion",
+          "code": "LN-141Q",
+          "planets": [
+            {
+              "name": "Xomion I",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Brassy Outcrop",
+                "Chalcocite",
+                "Cupric Stone",
+                "Ferrous Outcrop",
+                "Titanomagnetite",
+                "Malachite",
+                "Ferric Stone",
+                "Azurite",
+                "Tenorite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Iron Deposit",
+                "Copper Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Xomion II",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Ferric Stone",
+                "Siderite",
+                "Ferrous Outcrop",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                "Malachite",
+                "Azurite",
+                "Tenorite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [],
+          "ftl": [
+            "Visheia (DW-4558A)",
+            "AA-779C",
+            "CJ-137O",
+            "Phelyni Xitius (ZV-993W)"
+          ]
+        },
+        {
+          "name": "Phelyni Xitius",
+          "code": "ZV-993W",
+          "planets": [
+            {
+              "name": "Phelyni Xitius I",
+              "type": "Terrestrial Planet",
+              "conditions": "Hot",
+              "resources": [
+                "Sandstone Mound",
+                "Magnetite",
+                "Basalt Shell",
+                "Wolframite",
+                "Titanomagnetite",
+                "Ferrous Outcrop",
+                "Gray Quartz",
+                "Ferric Stone"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Phelyni Xitius II",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Ferric Stone",
+                "Ferrous Outcrop",
+                "Vitriol Geyser",
+                "Brassy Outcrop",
+                "Chalcopyrite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Cupric Stone",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Phelyni Xitius III",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Sulphuric Stone",
+                "Brassy Outcrop",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Cupric Stone",
+                "Hollow Outcrop",
+                "Chalcopyrite",
+                "Chalcocite"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Vitriol Pool"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Phelyni Xitius IV",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Titanomagnetite",
+                "Brassy Outcrop",
+                "Chalcocite",
+                "Magnetite",
+                "Cupric Stone",
+                "Unknown Resource",
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "PHE-BZ6",
+              "resources": [
+                "White Quartz"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "PHE-CO8",
+              "resources": [
+                "Titanite",
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Xomion (LN-141Q)",
+            "CJ-137O",
+            "UH-701A",
+            "Racices (NF-656N)",
+            "Maxa (JM-527X)"
+          ]
+        },
+        {
+          "name": "Racices",
+          "code": "NF-656N",
+          "planets": [
+            {
+              "name": "Racices I",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Brassy Outcrop",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Cupric Stone",
+                "Chalcocite",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Malachite",
+                "Sulphuric Stone",
+                "Chalcopyrite",
+                "Azurite",
+                "Tenorite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Racices II",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Basalt Shell",
+                "Hollow Outcrop",
+                {
+                  "name": "Magnetite",
+                  "dark_side": true
+                },
+                {
+                  "name": "Titanomagnetite",
+                  "dark_side": true
+                },
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                {
+                  "name": "Coal Clump",
+                  "dark_side": true
+                },
+                {
+                  "name": "Chalcedony Shell",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Titanium Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "RAC-BO5",
+              "resources": [
+                "Plagnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Phelyni Xitius (ZV-993W)",
+            "Scoraco (YV-692S)",
+            "Creshion (BW-367J)",
+            "Maxa (JM-527X)"
+          ]
+        },
+        {
+          "name": "Scoraco",
+          "code": "YV-692S",
+          "planets": [
+            {
+              "name": "Scoraco I",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Sandstone Mound",
+                "Chalcocite",
+                "Siderite",
+                "Brassy Outcrop",
+                "Cupric Stone",
+                "Chalcedony Shell",
+                "Coal Clump",
+                "Sulphuric Stone",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Graphite",
+                "Chalcopyrite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Scoraco II",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Coal Clump",
+                "Ferrous Outcrop",
+                "Cupric Stone",
+                "Chalcopyrite",
+                "Chalcocite",
+                "Brassy Outcrop",
+                "Sulphuric Stone",
+                "Siderite",
+                "Ferric Stone"
+              ],
+              "deposits": [
+                "Coal Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Scoraco III",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Magnetite",
+                "Titanomagnetite",
+                "Chalcedony Shell",
+                "Basalt Shell",
+                {
+                  "name": "Elmerite",
+                  "dark_side": true
+                },
+                "Coal Clump",
+                "Graphite"
+              ],
+              "deposits": [
+                "Titanium Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Scoraco IV",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Magnetite",
+                "Titanomagnetite",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Hollow Outcrop",
+                "Unknown Resource",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                },
+                "Unknown Resource",
+                {
+                  "name": "Unknown Resource",
+                  "dark_side": true
+                }
+              ],
+              "deposits": [
+                "Titanium Deposit",
+                "Iron Deposit"
+              ],
+              "bases": []
+            },
+            {
+              "name": "Scoraco V",
+              "type": "Terrestrial Planet",
+              "conditions": "Very Hot",
+              "resources": [
+                "Ferrous Outcrop",
+                "Wolframite",
+                "Siderite",
+                "Titanomagnetite",
+                "Magnetite",
+                "Coal Clump",
+                "Ferric Stone",
+                "Graphite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "SCO-FG9",
+              "resources": [
+                "Plagnetite",
+                "Titanite"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "SCO-DP0",
+              "resources": [
+                "Plagnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "PC-4566N",
+            "Camion (QN-864V)",
+            "Creshion (BW-367J)",
+            "Racices (NF-656N)",
+            "UH-701A",
+            "AD-857R",
+            "EJ-298B"
+          ]
+        },
+        {
+          "name": "Camion",
+          "code": "QN-864V",
+          "planets": [
+            {
+              "name": "Camion I",
+              "type": "Ocean Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Tungsten Reduction",
+                "Coal Clump",
+                "Sulphuric Stone",
+                "Ferrous Outcrop",
+                "Ferric Stone",
+                "Gigantic Diamonds"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Camion II",
+              "type": "Terrestrial Planet",
+              "conditions": "Frozen",
+              "resources": [
+                "Coal Clump",
+                "Tenorite",
+                "Titanomagnetite",
+                "Magnetite",
+                "Azurite",
+                "Cooperite",
+                "Malachite",
+                "Basalt Shell"
+              ],
+              "deposits": [],
+              "bases": []
+            },
+            {
+              "name": "Camion III",
+              "type": "Terrestrial Planet",
+              "conditions": "Temperate",
+              "resources": [
+                "Cupric Stone",
+                "Sulphuric Stone",
+                "Siderite",
+                "Coal Clump",
+                "Brassy Outcrop",
+                "Chalcopyrite",
+                "Chalcocite",
+                "Ferrous Outcrop",
+                "Ferric Stone"
+              ],
+              "deposits": [
+                "Iron Deposit",
+                "Copper Deposit"
+              ],
+              "bases": []
+            }
+          ],
+          "stations": [],
+          "asteroids": [
+            {
+              "name": "CAM-BN9",
+              "resources": [
+                "Magnetite"
+              ],
+              "deposits": [],
+              "bases": []
+            }
+          ],
+          "ftl": [
+            "Vavor (JG-578E)",
+            "Creshion (BW-367J)",
+            "Scoraco (YV-692S)",
+            "PC-4566N",
+            "OR-278K"
           ]
         }
       ]

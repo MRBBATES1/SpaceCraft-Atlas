@@ -300,6 +300,13 @@
     text-align: center;
   }
   .action-btn:hover { color: var(--text2); border-color: var(--border); }
+  .my-bases-btn { flex: none; width: 100%; color: #f5a623; border-color: rgba(245,166,35,0.4); }
+  .my-bases-btn:hover { color: #f5a623; border-color: #f5a623; background: rgba(245,166,35,0.1); }
+  .my-bases-btn.active { color: #f5a623; border-color: #f5a623; background: rgba(245,166,35,0.22); }
+  .resource-filter-bar.my-bases-bar { background: rgba(245,166,35,0.1); border-color: rgba(245,166,35,0.4); }
+  .resource-filter-bar.my-bases-bar .resource-filter-bar-label { color: #f5a623; }
+  .sys-item-bases { margin-top: 5px; font-family: var(--mono); font-size: var(--fs-sm); line-height: 1.45; color: #f5a623; overflow-wrap: anywhere; }
+  .sys-item-bases span { color: var(--text2); }
 
   .sys-list { flex: 1; overflow-y: auto; }
 
@@ -474,10 +481,13 @@
     transition: all .15s; padding: 0;
     opacity: 0;
   }
-  .planet-card:hover .planet-base-btn { opacity: 1; }
+  .planet-card:hover .planet-base-btn, .planet-base-btn:focus-visible { opacity: 1; }
   .planet-base-btn:hover { border-color: #f5a623; color: #f5a623; background: rgba(245,166,35,0.1); }
   .planet-base-btn.marked { opacity: 1; color: #f5a623; border-color: #f5a623; background: rgba(245,166,35,0.15); }
   .player-base-tag { background: rgba(245,166,35,0.15); color: #f5a623; border: 1px solid rgba(245,166,35,0.4); }
+  button.player-base-tag { cursor: pointer; text-align: left; overflow-wrap: anywhere; transition: background .15s; }
+  button.player-base-tag:hover, button.player-base-tag:focus-visible { background: rgba(245,166,35,0.3); }
+  .player-bases .tag-group-label { color: #f5a623; }
   .planet-name { font-family: var(--head); font-size: var(--fs-lg); font-weight: 600; letter-spacing: 1px; color: var(--text); margin-bottom: 3px; }
   .planet-type { font-family: var(--mono); font-size: var(--fs-sm); color: var(--text2); letter-spacing: 1px; margin-bottom: 10px; }
   .planet-unknown .planet-name { color: var(--text2); }
@@ -592,12 +602,32 @@
   #base-modal .credits-box { max-width: 420px; }
   #base-modal .credits-title { color: #f5a623; margin-bottom: 6px; }
   .base-modal-planet { font-family: var(--mono); font-size: var(--fs-sm); color: var(--text2); letter-spacing: 1px; margin-bottom: 18px; }
-  .base-modal-label { font-family: var(--mono); font-size: var(--fs-xs); color: var(--text2); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px; }
+  .base-modal-label { display: block; font-family: var(--mono); font-size: var(--fs-xs); color: var(--text2); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px; }
   .base-modal-input {
     width: 100%; background: rgba(19,22,31,0.7); border: 1px solid var(--border2); border-radius: 2px;
     padding: 8px 10px; color: var(--text); font-family: var(--mono); font-size: var(--fs-md); outline: none;
   }
   .base-modal-input:focus { border-color: #f5a623; }
+  .base-modal-section { margin-top: 18px; }
+  .base-res-add { display: flex; gap: 6px; position: relative; }
+  .base-res-add .base-modal-input { flex: 1; min-width: 0; }
+  .base-res-suggest {
+    display: none; position: absolute; top: calc(100% + 2px); left: 0; right: 0; z-index: 5;
+    max-height: 190px; overflow-y: auto; background: var(--bg3);
+    border: 1px solid #f5a623; border-radius: 2px; box-shadow: 0 8px 24px rgba(0,0,0,.55);
+  }
+  .base-res-suggest.open { display: block; }
+  .base-res-option { display: flex; justify-content: space-between; gap: 10px; padding: 5px 10px; font-family: var(--mono); font-size: var(--fs-sm); color: var(--text); cursor: pointer; }
+  .base-res-option span { color: var(--text2); font-size: var(--fs-xs); white-space: nowrap; }
+  .base-res-option:hover, .base-res-option.active { background: rgba(245,166,35,0.16); }
+  .base-res-list { display: flex; flex-direction: column; gap: 3px; margin-top: 8px; max-height: 170px; overflow-y: auto; }
+  .base-res-row { display: flex; align-items: center; gap: 8px; padding: 4px 4px 4px 10px; background: var(--bg4); border: 1px solid var(--border2); border-radius: 2px; font-family: var(--mono); font-size: var(--fs-sm); color: var(--text); }
+  .base-res-row span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+  .base-res-row button { background: none; border: none; color: var(--text2); cursor: pointer; font-size: var(--fs-md); line-height: 1; padding: 4px 6px; }
+  .base-res-row button:hover { color: var(--red); }
+  .base-res-empty { font-family: var(--mono); font-size: var(--fs-sm); color: var(--text2); padding: 4px 0; }
+  .base-modal-error { font-family: var(--mono); font-size: var(--fs-sm); color: var(--red); margin-top: 12px; }
+  .base-modal-error:empty { display: none; }
   .base-modal-hint { font-family: var(--mono); font-size: var(--fs-xs); color: var(--text2); margin-top: 6px; }
   .base-modal-actions { display: flex; gap: 8px; margin-top: 20px; align-items: center; }
   .base-modal-btn {
@@ -610,6 +640,22 @@
   .base-modal-btn.cancel:hover { color: var(--text); border-color: var(--text2); }
   .base-modal-btn.remove { border: 1px solid rgba(217,79,79,0.5); color: var(--red); margin-left: auto; }
   .base-modal-btn.remove:hover { background: var(--red-bg); }
+  /* ── MY BASE INFO POP-UP ── */
+  #base-info-modal {
+    display: none;
+    position: fixed; inset: 0; z-index: 2000;
+    align-items: center; justify-content: center;
+    background: rgba(10,16,24,0.82);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+  #base-info-modal .credits-box { max-width: 420px; }
+  #base-info-modal .credits-title { color: #f5a623; margin-bottom: 16px; padding-right: 10px; text-transform: none; letter-spacing: 1px; line-height: 1.25; overflow-wrap: anywhere; }
+  .base-info-grid { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: baseline; font-size: var(--fs-md); }
+  .base-info-grid dt { font-family: var(--mono); font-size: var(--fs-xs); color: var(--text2); letter-spacing: 2px; text-transform: uppercase; }
+  .base-info-grid dd { color: var(--text); }
+  .base-info-res { max-height: 220px; overflow-y: auto; }
+  .base-info-res .tag { color: var(--text); }
 
   #credits-modal {
     display: none;
@@ -757,6 +803,7 @@
           <button class="action-btn" onclick="expandAll()">Expand all</button>
           <button class="action-btn" onclick="collapseAll()">Collapse all</button>
         </div>
+        <button class="action-btn my-bases-btn" id="my-bases-btn" onclick="toggleMyBasesFilter()" aria-pressed="false" title="Show only the systems where you have a base">⌂ My Bases</button>
       </div>
       <div class="sys-list" id="sys-list"></div>
     </div>
@@ -776,6 +823,7 @@ let activeSystemCode = null;
 let activeView = null; // 'system' | 'rules'
 let sectorOpen = {};   // sectorName -> bool
 let resourceFilter = null; // resource name being filtered in sidebar
+let myBasesFilter = false; // sidebar shows only systems with one of my bases
 
 // Resource entries are either a plain string ("Ice") or an object
 // { "name": "Ice", "dark_side": true } for a resource on the planet's dark side.
@@ -791,25 +839,39 @@ function getPlayerBases() {
   try { return JSON.parse(localStorage.getItem(BASES_KEY) || '{}'); } catch { return {}; }
 }
 
-function isPlayerBase(planetName) {
-  return !!getPlayerBases()[planetName];
-}
-
-// Bases are stored as { "Planet Name": "Base name" }.
-// Older saves stored `true`; those (and blank names) fall back to the planet name.
-function getPlayerBaseName(planetName) {
+// Bases are stored as { "Planet Name": [ { id, name, resources: ["Iron Ore", …] }, … ] }.
+// Older saves held one base per planet, as its name or `true` (no name). They are read as a
+// one-item list here and written in the new form the next time that planet's bases change.
+function getBasesOn(planetName) {
   const v = getPlayerBases()[planetName];
-  return (typeof v === 'string' && v.trim()) ? v.trim() : null;
+  if (!v) return [];
+  const list = Array.isArray(v) ? v : [{ id: 'first', name: typeof v === 'string' ? v : '', resources: [] }];
+  return list.filter(b => b && typeof b === 'object').map(b => ({
+    id: String(b.id),
+    name: String(b.name || '').trim(),
+    resources: Array.isArray(b.resources) ? b.resources.map(String) : []
+  }));
 }
-function playerBaseLabel(planetName) {
-  const n = getPlayerBaseName(planetName);
-  return n ? `${n} · ${planetName}` : planetName;
+// Unnamed bases show the planet name, numbered from the second one on a planet
+function baseLabel(planetName, base) {
+  if (base.name) return base.name;
+  const n = getBasesOn(planetName).findIndex(b => b.id === base.id);
+  return n > 0 ? `${planetName} #${n + 1}` : planetName;
 }
-function savePlayerBases(bases) {
-  try { localStorage.setItem(BASES_KEY, JSON.stringify(bases)); } catch {}
+// Every one of my bases in a system, as [{ planet, base }]
+function systemBases(sys) {
+  return sortPlanets(sys.planets, 'name').flatMap(p => getBasesOn(p.name).map(base => ({ planet: p.name, base })));
+}
+// Returns false if the browser refused to store the change
+function setBasesOn(planetName, list) {
+  const bases = getPlayerBases();
+  if (list.length) bases[planetName] = list; else delete bases[planetName];
+  try { localStorage.setItem(BASES_KEY, JSON.stringify(bases)); } catch { return false; }
   renderSidebar();
   renderDetail();
+  return true;
 }
+
 // ── CURRENT LOCATION (localStorage, one system at a time) ──
 const LOCATION_KEY = 'spacecraft_atlas_current_location';
 const PIN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
@@ -863,40 +925,155 @@ function jsArg(s) {
   return escHtml(String(s ?? '').replace(/\\/g,'\\\\').replace(/'/g,"\\'"));
 }
 
-// Clicking ⌂ opens the dialog: name a new base, or rename / remove an existing one
-let baseModalPlanet = null;
-function togglePlayerBase(planetName) {
-  baseModalPlanet = planetName;
-  const existing = isPlayerBase(planetName);
-  document.getElementById('base-modal-title').textContent = existing ? 'Edit My Base' : 'Mark as My Base';
-  document.getElementById('base-modal-planet').textContent = planetName;
-  const inp = document.getElementById('base-modal-input');
-  inp.value = getPlayerBaseName(planetName) || '';
-  inp.placeholder = planetName;
-  document.getElementById('base-modal-remove').style.display = existing ? '' : 'none';
-  document.getElementById('base-modal-save').textContent = existing ? 'Save' : 'Mark base';
-  document.getElementById('base-modal').style.display = 'flex';
-  setTimeout(() => { inp.focus(); inp.select(); }, 0);
+// ── MY BASE DIALOG ──
+// ⌂ on a planet card adds a base; Edit in the info pop-up opens the same dialog for an existing one
+let baseModal = null; // { planet, id (null = new base), resources, dirty, confirmRemove }
+let baseSuggest = { items: [], idx: -1 };
+const el = id => document.getElementById(id);
+
+function openBaseModal(planetName, id = null) {
+  const base = id === null ? null : getBasesOn(planetName).find(b => b.id === id);
+  baseModal = { planet: planetName, id: base ? base.id : null, resources: base ? [...base.resources] : [], dirty: false, confirmRemove: false };
+  el('base-modal-title').textContent = base ? 'Edit Base' : 'Add Base';
+  el('base-modal-planet').textContent = planetName;
+  el('base-modal-input').value = base ? base.name : '';
+  el('base-modal-input').placeholder = planetName;
+  el('base-res-input').value = '';
+  el('base-modal-error').textContent = '';
+  el('base-modal-remove').style.display = base ? '' : 'none';
+  el('base-modal-remove').textContent = 'Remove base';
+  el('base-modal-save').textContent = base ? 'Save' : 'Add base';
+  closeBaseSuggest();
+  renderBaseResources();
+  el('base-modal').style.display = 'flex';
+  setTimeout(() => { el('base-modal-input').focus(); el('base-modal-input').select(); }, 0);
 }
 function closeBaseModal() {
-  document.getElementById('base-modal').style.display = 'none';
-  baseModalPlanet = null;
+  el('base-modal').style.display = 'none';
+  baseModal = null;
+}
+// A stray click outside the box must not throw away a half-entered base
+function baseModalBackdrop() {
+  if (baseModal && !baseModal.dirty) closeBaseModal();
 }
 function saveBaseModal() {
-  if (!baseModalPlanet) return;
-  const name = document.getElementById('base-modal-input').value.trim();
-  const bases = getPlayerBases();
-  bases[baseModalPlanet] = name || true;   // no name → planet name is shown
-  closeBaseModal();
-  savePlayerBases(bases);
+  if (!baseModal) return;
+  addBaseResource();   // include a resource that was typed but not added yet
+  const { planet, id, resources } = baseModal;
+  const name = el('base-modal-input').value.trim();
+  const list = getBasesOn(planet);
+  const current = list.find(b => b.id === id);
+  if (current) Object.assign(current, { name, resources });
+  else list.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), name, resources });
+  if (setBasesOn(planet, list)) closeBaseModal();
+  else el('base-modal-error').textContent = 'Your browser blocked saving, so this base was not stored.';
 }
 function removeBaseModal() {
-  if (!baseModalPlanet) return;
-  const bases = getPlayerBases();
-  delete bases[baseModalPlanet];
-  closeBaseModal();
-  savePlayerBases(bases);
+  if (!baseModal) return;
+  if (!baseModal.confirmRemove) {
+    baseModal.confirmRemove = true;
+    el('base-modal-remove').textContent = 'Confirm remove';
+    return;
+  }
+  const { planet, id } = baseModal;
+  if (setBasesOn(planet, getBasesOn(planet).filter(b => b.id !== id))) closeBaseModal();
+  else el('base-modal-error').textContent = 'Your browser blocked saving, so this base was not removed.';
 }
+
+// Resource list inside the dialog
+function renderBaseResources() {
+  el('base-res-list').innerHTML = baseModal.resources.length
+    ? baseModal.resources.map((r, i) => `<div class="base-res-row"><span>${escHtml(r)}</span><button type="button" onclick="removeBaseResource(${i})" title="Remove" aria-label="Remove ${escHtml(r)}">✕</button></div>`).join('')
+    : '<div class="base-res-empty">No resources added yet</div>';
+}
+function addBaseResource(value) {
+  const inp = el('base-res-input');
+  const typed = (value ?? inp.value).trim();
+  inp.value = '';
+  closeBaseSuggest();
+  if (!typed) return;
+  const same = r => r.toLowerCase() === typed.toLowerCase();
+  if (baseModal.resources.some(same)) return;
+  const known = baseResourcePool().find(o => same(o.name));   // use the Atlas spelling when there is one
+  baseModal.resources.push(known ? known.name : typed);
+  baseModal.dirty = true;
+  renderBaseResources();
+  el('base-res-list').scrollTop = el('base-res-list').scrollHeight;
+}
+function removeBaseResource(i) {
+  baseModal.resources.splice(i, 1);
+  baseModal.dirty = true;
+  renderBaseResources();
+}
+// Suggestions: what is on this planet first, then everything else named in the Atlas
+function baseResourcePool() {
+  const isReal = n => n && !/^unknown\b/i.test(n);
+  const here = new Set(), rest = new Set();
+  getAllSystems().forEach(sys => sys.planets.concat(sys.asteroids || []).forEach(p => {
+    const target = p.name === baseModal.planet ? here : rest;
+    (p.resources || []).map(resName).concat(p.deposits || []).filter(isReal).forEach(n => target.add(n));
+  }));
+  Object.entries(atlasData.universe_rules || {}).forEach(([res, src]) => [res, ...Object.keys(src || {})].forEach(n => rest.add(n)));
+  const az = (a, b) => a.localeCompare(b);
+  return [...here].sort(az).map(name => ({ name, here: true }))
+    .concat([...rest].filter(n => !here.has(n)).sort(az).map(name => ({ name, here: false })));
+}
+function showBaseSuggest() {
+  const q = el('base-res-input').value.trim().toLowerCase();
+  const used = baseModal.resources.map(r => r.toLowerCase());
+  baseSuggest.items = baseResourcePool().filter(o => o.name.toLowerCase().includes(q) && !used.includes(o.name.toLowerCase()));
+  baseSuggest.idx = -1;
+  const box = el('base-res-suggest');
+  box.innerHTML = baseSuggest.items.map((o, i) =>
+    `<div class="base-res-option" data-i="${i}">${escHtml(o.name)}${o.here ? '<span>on this planet</span>' : ''}</div>`).join('');
+  box.scrollTop = 0;
+  box.classList.toggle('open', baseSuggest.items.length > 0);
+}
+function closeBaseSuggest() {
+  el('base-res-suggest').classList.remove('open');
+  baseSuggest.idx = -1;
+}
+function baseResourceKey(e) {
+  const box = el('base-res-suggest'), open = box.classList.contains('open');
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    e.preventDefault();
+    if (!open) { showBaseSuggest(); return; }
+    const n = baseSuggest.items.length, d = e.key === 'ArrowDown' ? 1 : -1;
+    baseSuggest.idx = baseSuggest.idx < 0 ? (d > 0 ? 0 : n - 1) : (baseSuggest.idx + d + n) % n;
+    [...box.children].forEach((c, i) => c.classList.toggle('active', i === baseSuggest.idx));
+    box.children[baseSuggest.idx].scrollIntoView({ block: 'nearest' });
+  } else if (e.key === 'Enter') {
+    e.preventDefault();
+    addBaseResource(open && baseSuggest.idx >= 0 ? baseSuggest.items[baseSuggest.idx].name : undefined);
+  } else if (e.key === 'Escape' && open) {
+    e.stopPropagation();   // close the suggestions, not the dialog
+    closeBaseSuggest();
+  }
+}
+function pickBaseSuggest(e) {
+  e.preventDefault();   // keep focus in the input
+  const opt = e.target.closest('.base-res-option');
+  if (opt) addBaseResource(baseSuggest.items[+opt.dataset.i].name);
+}
+
+// ── MY BASE INFO POP-UP ──
+function openBaseInfo(planetName, id) {
+  const base = getBasesOn(planetName).find(b => b.id === id);
+  const has = s => s.planets.some(p => p.name === planetName);
+  const sys = getAllSystems().find(s => s.code === activeSystemCode && has(s)) || getAllSystems().find(has);
+  if (!base || !sys) return;
+  el('base-info-name').textContent = `⌂ ${baseLabel(planetName, base)}`;
+  el('base-info-sector').textContent = sys.sectorName;
+  el('base-info-system').textContent = `${sys.name} (${sys.code})`;
+  el('base-info-planet').textContent = planetName;
+  el('base-info-res').innerHTML = base.resources.length
+    ? `<div class="tags">${base.resources.map(r => `<span class="tag tag-res">${escHtml(r)}</span>`).join('')}</div>`
+    : '<div class="base-res-empty">No resources listed. Use Edit to add some.</div>';
+  el('base-info-edit').onclick = () => { closeBaseInfo(); openBaseModal(planetName, id); };
+  el('base-info-modal').style.display = 'flex';
+  el('base-info-edit').focus();
+}
+function closeBaseInfo() { el('base-info-modal').style.display = 'none'; }
 
 // ── FILE LOADING ──
 const dropZone = document.getElementById('drop-zone');
@@ -976,6 +1153,7 @@ function resetApp() {
   activeView = null;
   sectorOpen = {};
   resourceFilter = null;
+  myBasesFilter = false;
   document.getElementById('map-info-region').textContent  = '—';
   document.getElementById('map-info-quadrant').textContent = '—';
   document.getElementById('topbar-map-info').style.display = 'none';
@@ -1062,10 +1240,27 @@ function setResourceFilter(res) {
     resourceFilter = null;
   } else {
     resourceFilter = res;
+    myBasesFilter = false;
   }
   renderSidebar();
   // Re-render detail so button state updates
   renderDetail();
+}
+
+// Shows only systems with one of my bases. Typing in the search box narrows that list.
+function toggleMyBasesFilter() {
+  myBasesFilter = !myBasesFilter;
+  if (myBasesFilter) resourceFilter = null;
+  renderSidebar();
+  renderDetail();
+}
+function sysMatchesQuery(s, query) {
+  const hit = t => String(t || '').toLowerCase().includes(query);
+  return hit(s.name) || hit(s.code) ||
+    s.planets.concat(s.asteroids || []).some(p =>
+      hit(p.name) || (p.resources || []).some(r => hit(resName(r))) || (p.deposits || []).some(hit) || (p.bases || []).some(hit)) ||
+    (s.stations || []).some(st => hit(st.name) || (st.floors || []).some(hit)) ||
+    systemBases(s).some(({ planet, base }) => hit(baseLabel(planet, base)) || base.resources.some(hit));
 }
 
 function renderSidebar() {
@@ -1073,6 +1268,12 @@ function renderSidebar() {
   const query = document.getElementById('search').value.toLowerCase().trim();
 
   if (!atlasData) { list.innerHTML = ''; return; }
+
+  const myBaseCount = getAllSystems().reduce((n, sys) => n + systemBases(sys).length, 0);
+  const basesBtn = document.getElementById('my-bases-btn');
+  basesBtn.textContent = `⌂ My Bases (${myBaseCount})`;
+  basesBtn.classList.toggle('active', myBasesFilter);
+  basesBtn.setAttribute('aria-pressed', myBasesFilter);
 
   let html = '';
 
@@ -1121,23 +1322,24 @@ function renderSidebar() {
     return;
   }
 
+  // My Bases mode — only systems where I have a base, with the bases listed under each
+  if (myBasesFilter) {
+    const mine = getAllSystems().filter(sys => systemBases(sys).length).sort(byName);
+    const matches = query ? mine.filter(sys => sysMatchesQuery(sys, query)) : mine;
+    html += `<div class="resource-filter-bar my-bases-bar">
+      <span class="resource-filter-bar-label">⌂ My Bases</span>
+      <button class="resource-filter-clear" onclick="toggleMyBasesFilter()" title="Clear filter">✕</button>
+    </div>`;
+    if (!mine.length) html += `<div class="no-results">No bases yet. Open a system and click ⌂ on a planet card to add one.</div>`;
+    else if (!matches.length) html += `<div class="no-results">None of your base systems match "${escHtml(query)}"</div>`;
+    else matches.forEach(sys => { html += renderSysItem(sys, null, true); });
+    list.innerHTML = html;
+    return;
+  }
+
   // Search mode — flat list across all sectors
   if (query) {
-    const matches = getAllSystems().filter(s =>
-      s.name.toLowerCase().includes(query) ||
-      s.code.toLowerCase().includes(query) ||
-      s.planets.concat(s.asteroids || []).some(p =>
-        (p.name || '').toLowerCase().includes(query) ||
-        (p.resources || []).some(r => resName(r).toLowerCase().includes(query)) ||
-        (p.deposits || []).some(d => d.toLowerCase().includes(query)) ||
-        (p.bases || []).some(b => b.toLowerCase().includes(query))
-      ) ||
-      (s.stations || []).some(st =>
-        st.name.toLowerCase().includes(query) ||
-        (st.floors || []).some(f => f.toLowerCase().includes(query))
-      )
-    );
-
+    const matches = getAllSystems().filter(s => sysMatchesQuery(s, query));
     if (matches.length === 0) {
       html = `<div class="no-results">No results for "${query}"</div>`;
     } else {
@@ -1226,7 +1428,7 @@ function filledBelts(sys) {
   );
 }
 
-function renderSysItem(sys, jumps = null) {
+function renderSysItem(sys, jumps = null, listBases = false) {
   const active = sys.code === activeSystemCode && activeView === 'system' ? 'active' : '';
   const belts = filledBelts(sys);
   const bodies = sys.planets.concat(belts);
@@ -1240,7 +1442,7 @@ function renderSysItem(sys, jumps = null) {
   const depositNames = [...new Set(deposits)];
   const baseNames = [...new Set(bases)];
 
-  const playerBasePlanets = sys.planets.filter(p => isPlayerBase(p.name)).map(p => escHtml(playerBaseLabel(p.name)));
+  const myBases = systemBases(sys);
 
   const tip = lines => `<span class="badge-tooltip">${lines.join('<br>')}</span>`;
 
@@ -1261,12 +1463,13 @@ function renderSysItem(sys, jumps = null) {
   if (bases.length)       badges += `<span class="mini-badge mb-base">⌂ ${baseNames.length}${tip(baseNames)}</span>`;
   if (jumps) badges = `<span class="mini-badge mb-jumps">⇢ ${jumps}</span>` + badges;
   if (isCurrentLocation(sys.code)) badges = `<span class="mini-badge mb-here" title="You are here">◉ Here</span>` + badges;
-  if (playerBasePlanets.length) badges += `<span class="mini-badge mb-mybase">⌂ ${playerBasePlanets.length}${tip(['My Base:', ...playerBasePlanets])}</span>`;
+  if (myBases.length && !listBases) badges += `<span class="mini-badge mb-mybase">⌂ ${myBases.length}${tip(['My Bases:', ...myBases.map(({ planet, base }) => escHtml(base.name ? `${base.name} · ${planet}` : baseLabel(planet, base)))])}</span>`;
 
   return `<div class="sys-item ${active}" onclick="selectSystem('${jsArg(sys.code)}', '${jsArg(sys.sectorName)}')">
     <div class="sys-item-name">${sys.name}</div>
     <div class="sys-item-code">${sys.code}</div>
     ${badges ? `<div class="sys-item-badges">${badges}</div>` : ''}
+    ${listBases ? `<div class="sys-item-bases">${myBases.map(({ planet, base }) => `<div>⌂ ${escHtml(baseLabel(planet, base))}${base.name ? ` <span>· ${escHtml(planet)}</span>` : ''}</div>`).join('')}</div>` : ''}
   </div>`;
 }
 
@@ -1328,9 +1531,9 @@ function renderDetail() {
       const known = p.type !== 'Unknown';
       const hasDeposit = (p.deposits || []).length > 0;
       const hasBase = (p.bases || []).length > 0;
-      const isMyBase = isPlayerBase(p.name);
+      const myBases = getBasesOn(p.name);
       let cardClass = 'planet-card';
-      if (isMyBase) cardClass += ' player-base';
+      if (myBases.length) cardClass += ' player-base';
       else if (hasBase) cardClass += ' has-base';
       else if (hasDeposit) cardClass += ' has-deposit';
       else if (known) cardClass += ' known';
@@ -1367,10 +1570,11 @@ function renderDetail() {
       }
 
       html += `<div class="${cardClass}">
-        <button class="planet-base-btn ${isMyBase ? 'marked' : ''}" onclick="togglePlayerBase('${p.name.replace(/'/g,"\\'")}'); event.stopPropagation();" title="${isMyBase ? 'Rename or remove my base' : 'Mark as my base'}">⌂</button>
+        <button class="planet-base-btn ${myBases.length ? 'marked' : ''}" onclick="openBaseModal('${jsArg(p.name)}')" title="${myBases.length ? 'Add another base' : 'Add a base'}" aria-label="Add a base on ${escHtml(p.name)}">⌂</button>
         <div class="planet-name">${p.name}</div>
         <div class="planet-type">${known ? `${p.type} · ${p.conditions}` : 'Unknown'}</div>
-        ${isMyBase ? `<div class="tag-group"><div class="tags"><span class="tag player-base-tag">⌂ ${escHtml(getPlayerBaseName(p.name) || 'My Base')}</span></div></div>` : ''}
+        ${myBases.length ? `<div class="tag-group player-bases"><div class="tag-group-label">Bases</div><div class="tags">${myBases.map(b =>
+          `<button class="tag player-base-tag" onclick="openBaseInfo('${jsArg(p.name)}','${jsArg(b.id)}')" title="Show base details">⌂ ${escHtml(baseLabel(p.name, b))}</button>`).join('')}</div></div>` : ''}
         ${inner}
       </div>`;
     });
@@ -1511,19 +1715,51 @@ document.addEventListener('mouseout', e => {
 });
 </script>
 <!-- CREDITS MODAL -->
-<div id="base-modal" onclick="if(event.target===this)closeBaseModal()">
-  <div class="credits-box" onkeydown="if(event.key==='Escape')closeBaseModal()">
+<div id="base-modal" onclick="if(event.target===this)baseModalBackdrop()">
+  <div class="credits-box" role="dialog" aria-labelledby="base-modal-title" onkeydown="if(event.key==='Escape')closeBaseModal()">
     <button class="credits-close" onclick="closeBaseModal()" title="Close">✕</button>
-    <div class="credits-title" id="base-modal-title">Mark as My Base</div>
+    <div class="credits-title" id="base-modal-title">Add Base</div>
     <div class="base-modal-planet">⌂ <span id="base-modal-planet"></span></div>
-    <div class="base-modal-label">Base name</div>
+    <label class="base-modal-label" for="base-modal-input">Base name</label>
     <input class="base-modal-input" id="base-modal-input" maxlength="60" autocomplete="off"
+      oninput="baseModal.dirty=true"
       onkeydown="if(event.key==='Enter'){event.preventDefault();saveBaseModal();}">
     <div class="base-modal-hint">Use the name you gave the base in game. Leave blank to use the planet name.</div>
+    <div class="base-modal-section">
+      <label class="base-modal-label" for="base-res-input">Resources at this base</label>
+      <div class="base-res-add">
+        <input class="base-modal-input" id="base-res-input" maxlength="60" autocomplete="off" placeholder="Type a resource…"
+          oninput="baseModal.dirty=true;showBaseSuggest()" onclick="showBaseSuggest()" onblur="closeBaseSuggest()" onkeydown="baseResourceKey(event)">
+        <button type="button" class="base-modal-btn save" onclick="addBaseResource();document.getElementById('base-res-input').focus()">+ Add</button>
+        <div class="base-res-suggest" id="base-res-suggest" onmousedown="pickBaseSuggest(event)"></div>
+      </div>
+      <div class="base-res-list" id="base-res-list"></div>
+    </div>
+    <div class="base-modal-error" id="base-modal-error" role="alert"></div>
     <div class="base-modal-actions">
-      <button class="base-modal-btn save" id="base-modal-save" onclick="saveBaseModal()">Mark base</button>
+      <button class="base-modal-btn save" id="base-modal-save" onclick="saveBaseModal()">Add base</button>
       <button class="base-modal-btn cancel" onclick="closeBaseModal()">Cancel</button>
       <button class="base-modal-btn remove" id="base-modal-remove" onclick="removeBaseModal()">Remove base</button>
+    </div>
+  </div>
+</div>
+
+<div id="base-info-modal" onclick="if(event.target===this)closeBaseInfo()">
+  <div class="credits-box" role="dialog" aria-labelledby="base-info-name" onkeydown="if(event.key==='Escape')closeBaseInfo()">
+    <button class="credits-close" onclick="closeBaseInfo()" title="Close">✕</button>
+    <div class="credits-title" id="base-info-name"></div>
+    <dl class="base-info-grid">
+      <dt>Sector</dt><dd id="base-info-sector"></dd>
+      <dt>System</dt><dd id="base-info-system"></dd>
+      <dt>Planet</dt><dd id="base-info-planet"></dd>
+    </dl>
+    <div class="base-modal-section">
+      <div class="base-modal-label">Resources</div>
+      <div class="base-info-res" id="base-info-res"></div>
+    </div>
+    <div class="base-modal-actions">
+      <button class="base-modal-btn save" id="base-info-edit">Edit</button>
+      <button class="base-modal-btn cancel" onclick="closeBaseInfo()">Close</button>
     </div>
   </div>
 </div>

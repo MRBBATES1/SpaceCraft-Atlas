@@ -1259,20 +1259,11 @@ function buildAsteroidForm(){
   <div class="lbl">Asteroid Belt Name</div>
   <input class="sc-inp" id="inp-ast-name" placeholder="Asteroid belt name…">
 </div>
-<div class="sc-row col2" style="margin-top:4px;align-items:start;">
-  <div class="sc-field">
-    <div class="lbl">Resources <span style="text-transform:none;letter-spacing:0;">· drag to reorder</span></div>
-    <div id="tags-ast-resources-wrap"></div>
-  </div>
-  <div class="sc-field">
-    <div class="lbl">Deposits <span style="text-transform:none;letter-spacing:0;">· drag to reorder</span></div>
-    <div id="tags-ast-deposits-wrap"></div>
-  </div>
-</div>
 <div class="sc-field" style="margin-top:4px;">
-  <div class="lbl">Bases</div>
-  <div id="tags-ast-bases-wrap"></div>
+  <div class="lbl">Resources <span style="text-transform:none;letter-spacing:0;">· drag to reorder</span></div>
+  <div id="tags-ast-resources-wrap"></div>
 </div>
+
 <div class="sc-btn-row" style="margin-top:6px;">
   <button class="btn-save" id="btn-ast-save">Save Asteroid Belt</button>
   <div class="del-confirm" id="del-confirm-asteroid">
@@ -1286,9 +1277,7 @@ function buildAsteroidForm(){
 
 function bindAsteroidForm(){
   document.getElementById('tags-ast-resources-wrap').innerHTML = buildTagsWidget('ast-resources',[]);
-  document.getElementById('tags-ast-deposits-wrap').innerHTML = buildTagsWidget('ast-deposits',[]);
-  document.getElementById('tags-ast-bases-wrap').innerHTML = buildTagsWidget('ast-bases',[]);
-  initTags('ast-resources',[]); initTags('ast-deposits',[]); initTags('ast-bases',[]);
+  initTags('ast-resources',[]);
 
   const secSel = document.getElementById('sel-ast-sector');
   const sysSel = document.getElementById('sel-ast-sys');
@@ -1331,7 +1320,7 @@ function bindAsteroidForm(){
 
   function clearAsteroidFields(){
     document.getElementById('inp-ast-name').value='';
-    initTags('ast-resources',[]); initTags('ast-deposits',[]); initTags('ast-bases',[]);
+    initTags('ast-resources',[]);
     badge.textContent='NEW'; badge.className='mode-badge new-mode';
     delBtn.style.display='none'; hideDelConfirm('asteroid');
   }
@@ -1343,8 +1332,6 @@ function bindAsteroidForm(){
     if(!ast) return;
     document.getElementById('inp-ast-name').value=ast.name||'';
     initTags('ast-resources',ast.resources||[]);
-    initTags('ast-deposits',ast.deposits||[]);
-    initTags('ast-bases',ast.bases||[]);
     badge.textContent='EDITING'; badge.className='mode-badge';
     delBtn.style.display='';
   }
@@ -1358,11 +1345,13 @@ function bindAsteroidForm(){
     if(!name){ showMsg('Asteroid belt name is required.','err'); return; }
     const isNew = sel('sel-asteroid')==='__new__';
     const editIdx = isNew ? -1 : parseInt(sel('sel-asteroid'));
+    // Deposits/bases aren't edited here any more; any already in the file are kept as-is
+    const existing = isNew ? null : currentSystem()?.asteroids?.[editIdx];
     const obj = {
       name,
       resources: tagState['ast-resources'].slice(),
-      deposits: tagState['ast-deposits'].slice(),
-      bases: tagState['ast-bases'].slice()
+      deposits: (existing?.deposits||[]).slice(),
+      bases: (existing?.bases||[]).slice()
     };
     commitChange(a=>{
       const c=clone(a);
